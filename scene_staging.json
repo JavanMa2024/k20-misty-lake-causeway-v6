@@ -1,0 +1,302 @@
+{
+  "schema_version": "v10_staging_2.0",
+  "corridor_archetype": "S_waterfront_boardwalk",
+  "corridor_name": "V10 水上栈道 · 海湖河亲水长桥 × 岛礁岬角大留白",
+  "corridor_desc": "专为海面/湖面/河面栈道赛道打造的通透亲水构图！70% 赛道以木桩/石墩凌空架设在波光粼粼的动态水面之上，观水侧护栏极低通透（<=0.38m 绝不遮海面），搭配海蚀岩礁、灯塔岬角、水上玻璃/木廊通道与 360° 群岛天际线（彻底告别死板直线海平线）",
+  "terrain_mode": "archipelago_water_basin",
+  "terrain_ground_rule": "water_pier_pilings",
+  "rail_profile": "timber_bollard_rail",
+  "water_profile": {
+    "surface_kind": "lake",
+    "water_level_y": -1.4,
+    "shallow_color": "#4db6ac",
+    "deep_color": "#1a535c",
+    "foam_color": "#eef9f5",
+    "wave_amp": 0.12,
+    "flow_speed": 0.65,
+    "caustics_strength": 0.3,
+    "piling_spacing_m": 12.0,
+    "piling_style": "carved_stone_pier_with_moss_waterline",
+    "boardwalk_deck_style": "bluestone_and_cedar_causeway",
+    "horizon_islands_min": 7,
+    "floating_buoys_and_boats": true
+  },
+  "backdrop": {
+    "use_water_surface": true,
+    "skyline_mode": "ancient_ruin_valley",
+    "mountain_ring_mode": "layered_ink",
+    "forbid_flat_ocean": false,
+    "forbid_generic_mountain_rings": false,
+    "require_archipelago_horizon_break": true,
+    "note": "【V10 水上栈道核心要求】启用 env_water_boardwalk_v10 多层动态波光+深浅渐变+浅水焦散+礁石/桥墩入水泡沫水面，并强制用 >=7 座高低错落岛礁岬角与灯塔/远山剪影彻底打断齐平海平线！；远山轮廓必须非对称起伏并贴合本局色板与材质！"
+  },
+  "caps": {
+    "max_buildings": 26,
+    "max_trees": 64,
+    "max_rocks": 58,
+    "max_lamps": 26,
+    "max_sky_props": 6
+  },
+  "sections": [
+    {
+      "id": "sec_1",
+      "t_range": [
+        0.0,
+        0.15
+      ],
+      "zone_type": "harbor_pier_start",
+      "left_rule": "clustered_settlement",
+      "right_rule": "open_vista",
+      "width_mult": 1.12,
+      "left_rail_height_m": 0.56,
+      "right_rail_height_m": 0.34,
+      "allow_buildings_left": true,
+      "allow_buildings_right": false,
+      "allow_trees_left": true,
+      "allow_trees_right": false
+    },
+    {
+      "id": "sec_2",
+      "t_range": [
+        0.15,
+        0.38
+      ],
+      "zone_type": "open_ocean_boardwalk",
+      "left_rule": "open_vista",
+      "right_rule": "open_vista",
+      "width_mult": 1.02,
+      "left_rail_height_m": 0.34,
+      "right_rail_height_m": 0.34,
+      "allow_buildings_left": false,
+      "allow_buildings_right": false,
+      "allow_trees_left": false,
+      "allow_trees_right": false
+    },
+    {
+      "id": "sec_3",
+      "t_range": [
+        0.38,
+        0.51
+      ],
+      "zone_type": "enclosed_tunnel_canopy",
+      "left_rule": "tunnel_wall",
+      "right_rule": "tunnel_wall",
+      "width_mult": 0.94,
+      "left_rail_height_m": 0.72,
+      "right_rail_height_m": 0.72,
+      "allow_buildings_left": false,
+      "allow_buildings_right": false,
+      "allow_trees_left": false,
+      "allow_trees_right": false
+    },
+    {
+      "id": "sec_4",
+      "t_range": [
+        0.51,
+        0.7
+      ],
+      "zone_type": "marina_cluster_wharf",
+      "left_rule": "open_vista",
+      "right_rule": "clustered_settlement",
+      "width_mult": 1.04,
+      "left_rail_height_m": 0.32,
+      "right_rail_height_m": 0.58,
+      "allow_buildings_left": false,
+      "allow_buildings_right": true,
+      "allow_trees_left": false,
+      "allow_trees_right": true
+    },
+    {
+      "id": "sec_5",
+      "t_range": [
+        0.7,
+        0.87
+      ],
+      "zone_type": "hero_lighthouse_sweep",
+      "left_rule": "hero_focus",
+      "right_rule": "open_vista",
+      "width_mult": 1.08,
+      "left_rail_height_m": 0.34,
+      "right_rail_height_m": 0.32,
+      "allow_buildings_left": false,
+      "allow_buildings_right": false,
+      "allow_trees_left": false,
+      "allow_trees_right": false
+    },
+    {
+      "id": "sec_6",
+      "t_range": [
+        0.87,
+        1.0
+      ],
+      "zone_type": "causeway_sprint_finish",
+      "left_rule": "open_vista",
+      "right_rule": "clustered_settlement",
+      "width_mult": 1.1,
+      "left_rail_height_m": 0.34,
+      "right_rail_height_m": 0.54,
+      "allow_buildings_left": false,
+      "allow_buildings_right": true,
+      "allow_trees_left": false,
+      "allow_trees_right": true
+    }
+  ],
+  "tunnels": [
+    {
+      "id": "tunnel_1",
+      "t_range": [
+        0.38,
+        0.51
+      ],
+      "style": "朱漆雕花凌波画廊与悬灯连拱曲桥",
+      "clearance_height_m": 8.5
+    }
+  ],
+  "vista_clear_arcs": [
+    {
+      "t_range": [
+        0.0,
+        0.15
+      ],
+      "side": "right",
+      "side_sign": -1,
+      "clear_dist_m": 32.0,
+      "rule": "open_vista"
+    },
+    {
+      "t_range": [
+        0.15,
+        0.38
+      ],
+      "side": "left",
+      "side_sign": 1,
+      "clear_dist_m": 32.0,
+      "rule": "open_vista"
+    },
+    {
+      "t_range": [
+        0.15,
+        0.38
+      ],
+      "side": "right",
+      "side_sign": -1,
+      "clear_dist_m": 32.0,
+      "rule": "open_vista"
+    },
+    {
+      "t_range": [
+        0.51,
+        0.7
+      ],
+      "side": "left",
+      "side_sign": 1,
+      "clear_dist_m": 32.0,
+      "rule": "open_vista"
+    },
+    {
+      "t_range": [
+        0.7,
+        0.87
+      ],
+      "side": "left",
+      "side_sign": 1,
+      "clear_dist_m": 32.0,
+      "rule": "hero_focus"
+    },
+    {
+      "t_range": [
+        0.7,
+        0.87
+      ],
+      "side": "right",
+      "side_sign": -1,
+      "clear_dist_m": 32.0,
+      "rule": "open_vista"
+    },
+    {
+      "t_range": [
+        0.87,
+        1.0
+      ],
+      "side": "left",
+      "side_sign": 1,
+      "clear_dist_m": 32.0,
+      "rule": "open_vista"
+    }
+  ],
+  "clusters": [
+    {
+      "id": "cluster_1",
+      "t_anchor": 0.11,
+      "side": "left",
+      "side_sign": 1,
+      "zone_type": "harbor_pier_start",
+      "center": [
+        53.7,
+        1.5,
+        88.9
+      ],
+      "radius_m": 28.0,
+      "layout_pattern": "harbor_wharf_cluster",
+      "building_quota": 8,
+      "tree_quota": 16,
+      "facing_tangent": [
+        1.0,
+        -0.024
+      ],
+      "note": "仅在此簇半径内按「1大+2中+3小」抱团摆放，簇外严禁溢出到观景留白走廊！"
+    },
+    {
+      "id": "cluster_2",
+      "t_anchor": 0.605,
+      "side": "right",
+      "side_sign": -1,
+      "zone_type": "marina_cluster_wharf",
+      "center": [
+        -81.3,
+        4.7,
+        -129.8
+      ],
+      "radius_m": 28.0,
+      "layout_pattern": "harbor_wharf_cluster",
+      "building_quota": 8,
+      "tree_quota": 16,
+      "facing_tangent": [
+        -0.962,
+        0.273
+      ],
+      "note": "仅在此簇半径内按「1大+2中+3小」抱团摆放，簇外严禁溢出到观景留白走廊！"
+    },
+    {
+      "id": "cluster_3",
+      "t_anchor": 0.935,
+      "side": "right",
+      "side_sign": -1,
+      "zone_type": "causeway_sprint_finish",
+      "center": [
+        -110.6,
+        1.3,
+        118.6
+      ],
+      "radius_m": 28.0,
+      "layout_pattern": "harbor_wharf_cluster",
+      "building_quota": 8,
+      "tree_quota": 16,
+      "facing_tangent": [
+        0.793,
+        0.61
+      ],
+      "note": "仅在此簇半径内按「1大+2中+3小」抱团摆放，簇外严禁溢出到观景留白走廊！"
+    }
+  ],
+  "lamp_policy": {
+    "max_lamps": 26,
+    "placement_rule": "仅在发车广场、聚落簇边界与隧道出入口成组点缀，严禁沿整圈赛道每 20m 机械排队！"
+  },
+  "forbidden_code_patterns": [
+    "严禁写 for (let s = 0; s < world.L; s += 7..12) 全圈均匀插满建筑！",
+    "严禁写 while (tCount < 300) { const s = R() * world.L } 全圈随机撒树！",
+    "严禁在 vista_clear_arcs 指定侧的 32m 内放置任何建筑或高树！",
+    "严禁在水上栈道题材中铺设无波纹/无深浅/无泡沫的纯蓝死平板，或用高于 0.45m 的高墙堵死海面视野！"
+  ]
+}

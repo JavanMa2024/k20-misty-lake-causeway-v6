@@ -1,0 +1,358 @@
+{
+  "title": "烟雨画舫湖堤",
+  "category": "drift",
+  "cartridge_id": "K20_misty_lake_causeway",
+  "code": "K20",
+  "tagline": "V10 水系 · 翡翠明湖石堤曲桥 · 江南晨岚漂移连击赛",
+  "world_bible": "江南晨岚里，三位游侠驾青瓷画舫卡丁沿湖堤竞逐，以长弧横滑叠起踏浪连击。",
+  "vehicle_archetype": "东方青瓷鎏金画舫敞篷卡丁（翘檐小尾翼、宣纸灯笼头灯与竹编格栅）",
+  "visual_identity": {
+    "palette_theme": "青绿山水矿石色 · 宣纸暖白 · 朱砂漆与鎏金",
+    "lookdev_site": "jade",
+    "default_mood": "day",
+    "ui_family_hint": "东方绘画",
+    "ui_layout_variant": "right_rail"
+  },
+  "world_backdrop": {
+    "archetype": "ancient_ruin_valley",
+    "horizon_silhouette": "360°由至少7座高低错落的湖心岛礁、层叠青绿远山、崖畔古寺、飞檐楼阁与文峰塔组成不规则天际线；近岛有垂柳和亭台，远山以染青、染暖金空气透视逐层淡化，彻底消除笔直齐平的湖平线。",
+    "use_water_surface": true,
+    "lower_abyss_or_ground": "赛道下方为封闭翡翠浅湖，可见湖底青泥、沉水荷茎、石堤桩基与锦鲤；深水区呈青黛色，并由岛屿、荷叶和画舫打破水面。"
+  },
+  "rail_and_edge_style": {
+    "archetype": "timber_bollard_rail",
+    "curb_description": "青石湖堤采用朱砂红与宣纸白相间的低矮石质路肩；亲水观景段使用不高于0.35m的杉木短桩和单根朱漆横木，保持湖面视野通透；九曲木桥换用纤细朱漆栏杆，桥面外沿保留清晰防撞边线。",
+    "passage_feature": "设置一段90m长的朱漆雕花凌波画廊：半封闭木构长廊带连续飞檐、镂空花窗和悬挂宣纸灯，右侧花窗分段透出湖景；入口与出口采用宽净空飞檐门洞。"
+  },
+  "track_sections": [
+    {
+      "t_range": [
+        0.0,
+        0.14
+      ],
+      "zone_type": "grand_start_plaza",
+      "name": "青石湖堤起跑长桥·预告段",
+      "left_rule": "clustered_settlement",
+      "right_rule": "open_vista",
+      "note": "宽阔直道先让玩家观察起跑拱门、湖堤线和首个入弯方向；左侧集中布置茶寮、看台与旗杆，右侧完全打开翡翠湖面和远山。"
+    },
+    {
+      "t_range": [
+        0.14,
+        0.32
+      ],
+      "zone_type": "technical_s_bends",
+      "name": "荷塘九曲红栏木桥·练习段",
+      "left_rule": "dense_lotus",
+      "right_rule": "open_water",
+      "note": "连续九曲弯由短直线和反打弯组成，贴左侧荷塘内线可连续触发贴弯奖励，右侧外线更宽但容易因转向过度撞栏。"
+    },
+    {
+      "t_range": [
+        0.32,
+        0.46
+      ],
+      "zone_type": "bridge_interchange",
+      "name": "湖心亭阁拱桥立交·决胜段",
+      "left_rule": "open_vista",
+      "right_rule": "clustered_pavilions",
+      "note": "赛道登上宽幅石拱桥，桥下为画舫通航水道；外线弧度平缓、适合稳保连击，内线更短但桥栏压迫感强，右侧亭阁形成速度参照。"
+    },
+    {
+      "t_range": [
+        0.46,
+        0.58
+      ],
+      "zone_type": "gallery_passage",
+      "name": "朱漆雕花凌波画廊",
+      "left_rule": "enclosed_gallery",
+      "right_rule": "lattice_vista",
+      "note": "其中90m为半封闭画廊，地面由青石过渡为杉木板；连续灯影和花窗形成节奏点，出廊后立即接中等半径右弯。"
+    },
+    {
+      "t_range": [
+        0.58,
+        0.74
+      ],
+      "zone_type": "waterside_pavilion_esses",
+      "name": "荷塘水榭连环弯",
+      "left_rule": "clustered_settlement",
+      "right_rule": "open_water",
+      "note": "水榭、荷塘和短栈桥交替压缩视野，弯间距离允许三段漂移连续衔接；左侧建筑密集，右侧可利用湖面镜影判断横滑角度。"
+    },
+    {
+      "t_range": [
+        0.74,
+        0.9
+      ],
+      "zone_type": "long_causeway_sweep",
+      "name": "烟波长堤大弧弯",
+      "left_rule": "open_vista",
+      "right_rule": "willow_islands",
+      "note": "长弧横滑是叠高倍率的最佳区域，左侧无遮挡，右侧垂柳岛礁提供近景速度感；可选择贴内沿贪分或沿外沿维持高速。"
+    },
+    {
+      "t_range": [
+        0.9,
+        1.0
+      ],
+      "zone_type": "finish_straight",
+      "name": "画舫码头冲线段",
+      "left_rule": "boathouse_cluster",
+      "right_rule": "grandstand_cluster",
+      "note": "出弯后进入短直道，左侧为画舫码头，右侧为观礼棚；终点前保留一次加速带和宽裕落袋区，避免终点前断连造成争议。"
+    }
+  ],
+  "art_direction": {
+    "style": "现代国风青绿山水与木刻彩绘的3D风格化渲染。建筑和载具采用克制墨色轮廓勾边，主体使用石青、石绿、朱砂、鎏金与宣纸暖白矿石色；材质以粗糙度0.55~0.82的石材、木材、陶瓷釉和宣纸为主，丝绸与漆面仅保留雅致高光，禁止西式塑料游乐园质感。",
+    "lighting": "江南清晨日照，主光为偏暖的柔和斜阳，天空与阴影染青；镜面翡翠湖反射亭桥、画舫和远山，远景使用青绿到暖金的多层空气透视雾，近景保留柔和波光、荷瓣高光与薄水雾。",
+    "palette": {
+      "primary": "#3c7a6c",
+      "secondary": "#c44536",
+      "accent": "#e2b04a",
+      "sky": "#85b8b8",
+      "road": "#9c9484",
+      "ground": "#5d9c87",
+      "water": "#2a8c82",
+      "curb_a": "#c44536",
+      "curb_b": "#efe9d5",
+      "terrain_low": "#3c7a6c",
+      "terrain_high": "#5d9c87"
+    }
+  },
+  "ui_direction": {
+    "theme": "东方漆器卷轴UI：黑漆底、朱砂印章、鎏金描边、宣纸纹理和青瓷玉环。按钮设计成漆牌、卷轴签条与印章，不使用原生表单、下拉框或普通网页卡片；难度、赛道预览和车辆选择通过盖章、拨动卷轴与玉牌滑动完成。",
+    "menu_layout": "采用right_roster_stage：左侧约68%为3D互动车库和缓慢旋转的画舫卡丁，背景是可横向移动的青绿山水长卷；右侧为纵向车手与车辆名册，顶部悬置竖排标题和卡带印章，底部以卷轴签条显示属性与确认按钮。",
+    "hud_layout": "采用hud_arcade_top_telemetry：顶部弧形遥测带左侧常驻总积分，中央仅在漂移或连击窗口期放大显示青瓷玉环倍率印章、当前连击分和3.2秒倒计时细条，右侧显示名次、圈数与速度；其下左侧悬挂氮气和道具玉牌，右侧悬挂湖堤小图。断连时中央出现朱砂红抖动印章“断连！”，贴弯时弹出鎏金“贴弯!”。",
+    "pause_layout": "采用pause_oriental_scroll_tablet：暂停时画面压暗并展开一卷横向漆器卷轴，继续、重开、返回等选项以朱砂印章呈现，当前漂移分、最大连击和名次奖励分写在宣纸签条上。"
+  },
+  "gameplay_loop": {
+    "core_decision": "玩家在九曲亲水弯贴内线承受撞栏风险，换取高频贴弯加分并尽快叠至x5；或在宽拱桥外线走平缓弧线，以较低增长速度稳定保住连击。主动拉大横滑角和持续时间可提高每秒得分，但重撞或3.2秒内未衔接下一次漂移、小喷或加速带会清空未落袋连击。",
+    "drift_and_boost": "漂移判定要求车速大于10m/s且持续滑移；每秒基础分为baseRate=120×(1+|slipAngle|×1.4)，slipAngle按弧度计算。连续漂移、出弯小喷或加速带刷新3.2秒保鲜倒计时，倍率按x1→x2→x3→x4→x5提升。漂移蓄能阈值为0.55s、1.25s、2.2s，分别触发短喷、中喷、大喷：短喷0.6s、目标速度+3.5m/s；中喷1.0s、+6m/s；大喷1.5s、+9m/s。基础极速31.5m/s，大喷上限38m/s；起步加速倍率1.65。漂移中满足|lat|>hw×0.68且未重撞时，每次入弯触发一次+150“贴弯!”奖励。撞击导致车速骤降超过25%时，当前未落袋连击分清零并提示“断连！”。",
+    "items_and_skills": [
+      "墨鲤水弹：向前发射一枚沿水面滑行的墨鲤，命中后使目标打滑1.2秒并降低约30%车速；被命中者若降幅超过25%则断连。",
+      "荷盖护盾：生成6秒青绿荷盖护盾，抵挡一次水弹或碰撞，并保留当前连击分与倍率。",
+      "踏浪鼓：获得1.4秒踏浪加速，立即刷新3.2秒连击保鲜时间；适合在两个弯之间桥接连击，但加速期间更难贴弯。",
+      "折扇旋风：向两侧掀起短距离水墨气浪，推开近身对手并迫使其偏离弯心；命中不直接得分，但可制造超车窗口。"
+    ],
+    "rivals_and_difficulty": "同场固定为3辆卡丁车，玩家与另外2位车手竞速；AI使用与玩家相同的漂移判定、倍率、贴弯和断连规则，并按实际行驶轨迹同步模拟漂移得分。游赏档AI极速为目标值的92%~95%、漂移衔接较慢、偶有失误；争流档AI极速为97%~100%、更常贴内线并积极使用道具保鲜连击。",
+    "win_condition": "3圈完赛后的综合总分=漂移总分+名次奖励分；第1名+3000、第2名+2000、第3名+1200，总分最高者夺冠。"
+  },
+  "gameplay_mode": {
+    "id": "M2_drift_combo",
+    "name": "极限漂移连击积分赛",
+    "twist_rules": {
+      "scoring": "湖堤曲桥连续横滑叠x5踏浪连击倍率 + 亲水弯心贴弯加分",
+      "win_condition": "3圈完赛按 漂移总分 + 名次奖励分 决胜"
+    }
+  },
+  "handling_profile": {
+    "id": "drift_slippery",
+    "name": "横滑漂移大师档",
+    "top_speed": 31.5,
+    "launch_mult": 1.65,
+    "grip": 11.2,
+    "drift_grip_mult": 0.42,
+    "base_yaw": 1.98,
+    "drift_tiers_s": [
+      0.55,
+      1.25,
+      2.2
+    ],
+    "cam_back": 5.4,
+    "cam_height": 2.55,
+    "cam_fov": 62,
+    "desc": "低机位宽广FOV、极易起漂且横滑角度大、出弯小喷频繁爽快，专为漂移连击赛定制"
+  },
+  "tracks": [
+    {
+      "id": "track_1",
+      "name": "烟雨画舫湖堤",
+      "theme": "青石湖堤起跑长桥连接荷塘九曲红栏木桥，再登上湖心亭阁石拱桥；随后穿过朱漆凌波画廊，经荷塘水榭连环弯进入烟波长堤大弧，最后由画舫码头冲线。全线紧贴翡翠湖面，包含石堤、木栈桥、拱桥、画廊和开阔长弧五种路面节奏。",
+      "length_m": 1200,
+      "laps": 3,
+      "weather": "sun"
+    }
+  ],
+  "assets": {
+    "drivers": [
+      {
+        "id": "driver_1",
+        "name": "沈青漪",
+        "trait": "沉着细腻，善于规划弯序并稳定保持高倍率。",
+        "appearance": "青年女游侠，鹅蛋脸，高束马尾配青玉流苏发簪；穿石青与宣纸白拼接的窄袖竞速服，肩部有鎏金云纹，腕部束朱砂护腕，腰间悬一枚小玉环。"
+      },
+      {
+        "id": "driver_2",
+        "name": "陆砚舟",
+        "trait": "张扬果敢，偏爱贴弯贪分和极限反打。",
+        "appearance": "青年男游侠，轮廓分明，黑色短碎发配朱红束发带；穿墨黑与朱砂撞色的立领竞速服，胸前有鎏金水浪纹，手臂带不对称青瓷甲片护臂，整体利落有速度感。"
+      },
+      {
+        "id": "driver_3",
+        "name": "阿蘅",
+        "trait": "跳脱乐观，擅长借小喷和加速带不断刷新连击。",
+        "appearance": "青年女游侠，俏丽瓜子脸，双髻配斜戴的小竹编斗笠；穿荷粉、石绿与暖白相间的短袄式竞速服，袖口有荷叶褶边，腰间系鎏金铃铛和青绿色丝绦。"
+      }
+    ],
+    "karts": [
+      {
+        "id": "kart_body_1",
+        "name": "青瓷画舫·烟波号",
+        "handling": "均衡",
+        "appearance": "经典复古敞篷小跑车轮廓，一体式紧凑车壳配圆润长鼻、双圆宣纸灯笼头灯和竹编格栅，格栅外嵌拉丝鎏金框；车身采用青瓷釉烤漆，搭配拉丝鎏金、缝线皮革座椅和朱漆防滚架。辨识度装饰为翘檐小尾翼、莲瓣流苏车尾挂件与青绿水纹拉花，座舱内设圆形仪表盘。车身四角均有4个清晰深凹、底部敞开的半圆轮拱，装上独立宽胎后严丝合缝。"
+      },
+      {
+        "id": "kart_body_2",
+        "name": "碧荷轻舸·听雨号",
+        "handling": "灵巧",
+        "appearance": "短小精悍的流线运动敞篷街车轮廓，一体式紧凑车壳配俯冲车头、犀利狭长的玉带LED灯和简洁收腰车门；采用高饱和石青与朱砂撞色烤漆，搭配拉丝银、鎏金细边和青绿色缝线皮革。高耸立体大尾翼做成荷叶卷边造型，车侧有锦鲤鳍导流件，车尾配铜铃双出排气。车身四角均有4个清晰深凹、底部敞开的半圆轮拱，装上独立宽胎后严丝合缝。"
+      },
+      {
+        "id": "kart_body_3",
+        "name": "鎏金飞舸·破浪号",
+        "handling": "极速",
+        "appearance": "宽体肌肉双联涡轮敞篷跑车轮廓，一体式紧凑车壳配霸气肌肉车头、宽幅竹编进气格栅和双联巨型涡轮喷口；采用朱砂红与墨黑烤漆，搭配拉丝鎏金、抛光镀铬排气管和黑色缝线皮革。辨识度结构为鳌鱼造型立体尾翼、立体镀铬双排气管与鎏金云雷纹速度条纹。车身四角均有4个清晰深凹、底部敞开的半圆轮拱，装上独立宽胎后严丝合缝。"
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "landmark_1",
+        "name": "烟雨湖心阁",
+        "appearance": "位于湖心岛礁上的双层重檐楼阁，朱漆柱、青绿瓦、鎏金宝顶和飞檐翘角，底层环水设回廊，阁身倒映在湖面并由九曲栈桥与主赛道相连。"
+      },
+      {
+        "id": "landmark_2",
+        "name": "长虹跨湖石拱桥",
+        "appearance": "横跨湖面的巨型青石拱桥，主拱高阔，桥下可通行画舫；桥身带朱砂栏杆、望柱和石雕吸水兽，桥顶中央立有鎏金云纹牌坊。"
+      },
+      {
+        "id": "landmark_3",
+        "name": "九曲红栏木栈桥",
+        "appearance": "由杉木桩基托起的九曲栈桥，桥面连续转折，朱漆栏杆配鎏金柱头，转角处设置荷叶灯和观景小平台，桥下可见锦鲤与水草。"
+      }
+    ],
+    "prop_cast": {
+      "prop_building_1": "临水茶寮式水榭：青瓦歇山顶、朱漆柱、宣纸花窗与临水美人靠，屋檐悬挂小型纸灯。",
+      "prop_building_2": "双层望湖阁：重檐飞角、石青瓦、鎏金宝顶和环廊，底层架空于石墩之上。",
+      "prop_start_arch": "跨赛道起跑门楼：双根朱漆立柱、弧形飞檐横梁和中央宽净空，梁下悬鎏金题字匾额与成排宣纸灯。",
+      "prop_grandstand_1": "临湖观礼棚：木构阶梯看台覆青绿布幔，前沿设朱漆栏杆和鎏金云纹横幅。",
+      "prop_cottage_a": "白墙青瓦的江南临水茶寮，带木格窗、小挑檐和临水茶座。",
+      "prop_cottage_tall": "望湖更楼：三层木构高阁，层层收分并配飞檐与顶层观景廊。",
+      "prop_tunnel_portal": "朱漆雕花画廊门洞：双柱、斗拱、弧形飞檐和中央宽净空，门楣嵌鎏金卷草纹。",
+      "prop_bridge_arch": "青石拱桥结构段：弧形桥拱、石砌桥墩、桥面栏杆和雕花望柱。",
+      "prop_dock_1": "画舫码头栈道：杉木平台、青石踏步、系船石桩和可停靠小画舫的泊位。",
+      "prop_gazebo_1": "荷风亭：六角攒尖顶小亭，朱漆柱、石绿瓦、鎏金宝顶，亭内设石桌。",
+      "prop_ramp_1": "鲤鱼跃浪弧形起跳坡台：青石弧面、鎏金鱼纹包边和两侧低矮朱漆护沿。",
+      "prop_itembox_1": "青瓷鎏金莲瓣匣：缓慢旋转的莲瓣形能量匣，中心悬浮发光玉芯。",
+      "prop_lamp_1": "单臂宫灯路灯：墨色木质灯杆不发光，仅灯头处的宣纸灯笼独立发光。",
+      "prop_bunting_arch": "跨路朱漆灯串门架：两根木柱、弧形横梁与悬挂的宣纸灯串，不使用彩旗。",
+      "prop_chevron_sign": "弯道立体双箭头导视牌：朱漆底板、宣纸白双箭头和鎏金边框。",
+      "prop_fence_1": "低矮杉木护栏段：短木桩、单根朱漆横木和青石底座，保持通透。",
+      "prop_tree_pine_1": "高挑垂柳：弯曲树干与分层下垂柳丝，随风缓慢摆动。",
+      "prop_tree_broad_1": "宽冠古樟：粗壮树干、横向展开的多层树冠和青绿叶片团块。",
+      "prop_tree_blossom": "垂丝海棠：粉色花簇与青绿枝叶构成彩色点缀。",
+      "prop_bush_1": "菖蒲与矮荷丛：剑形叶片、圆润荷叶和少量粉白荷花。",
+      "prop_rock_1": "太湖石岩块：多孔、瘦皱、轮廓不规则，局部带青苔。",
+      "prop_cliff_slab": "青石叠岸模块：阶梯状石块、苔藓水线和刻有水纹的压顶石。",
+      "prop_balloon_1": "高空纸鸢与孔明灯组合：竹骨纸鸢缓慢起伏，暖白孔明灯分散远置。",
+      "prop_billboard_1": "卷轴式彩绘广告牌：展开的宣纸画卷、青绿山水图案、朱漆轴头与鎏金边框。",
+      "prop_banner_post": "朱漆导视旗杆：细长木杆、竖排布幡和鎏金云纹杆头。",
+      "prop_planter_1": "青瓷荷花缸：釉面缸体、荷叶、荷花与水面小灯。",
+      "prop_stall_1": "湖畔茶点补给亭：木构小摊、青绿布棚、茶壶蒸汽和漆器托盘。",
+      "prop_micro_scatter": "朱漆路锥、小石狮、莲灯与竹篓组合，尺寸小且沿路边疏密变化。",
+      "prop_vista_peak_1": "青绿主峰：陡峭层叠山体、披麻皴式岩面、染青雾带和山顶古松。",
+      "prop_skyline_tower_a": "曲面飞檐的望湖塔：多边形塔身、层层外挑屋檐和细长塔刹。",
+      "prop_vista_arch_far": "层叠远山间的古寺山门、楼阁群与廊桥剪影，以空气透视染淡。",
+      "prop_vista_spire_1": "文峰塔：高耸收分的七层砖塔、飞檐翘角和鎏金塔刹。"
+    }
+  },
+  "art_style": {
+    "id": "S6_oriental_ink",
+    "name": "东方国风 · 青绿山水与木刻彩绘（Oriental Cel-Ink）",
+    "three_material_rule": "Three.js 融合清雅国风矿石色板（roughness 0.55~0.82）+ 远山青绿层次渐变雾（空气透视染青/染暖金）+ 建筑/载具克制墨色轮廓勾边，严禁变成西式塑料游乐园",
+    "concept_style_prompt": "惊艳的现代国风青绿山水/新浮世绘木刻 3D 风格化渲染（类似《大神》《千里江山图》立体化），石青/石绿/朱砂/鎏金/宣纸暖白矿石色板、飞檐斗拱与层叠云雾山峦、克制墨线轮廓与雅致丝绸光泽",
+    "palette": {
+      "road_main": "#9c9484",
+      "curb_a": "#c44536",
+      "curb_b": "#efe9d5",
+      "terrain_low": "#3c7a6c",
+      "terrain_high": "#5d9c87",
+      "water": "#2a8c82",
+      "sky_top": "#85b8b8",
+      "accent": "#e2b04a"
+    }
+  },
+  "vfx_signature": {
+    "signature": "青绿墨浪踏水尾焰、碧波涟漪漂移水雾与鎏金荷瓣流丝",
+    "colors": {
+      "primary": "#2ec4b6",
+      "secondary": "#e2b04a",
+      "accent": "#f4f1de"
+    },
+    "skills": [
+      "vfx_mach_speedfx",
+      "vfx_nitro_flame",
+      "vfx_kart_headlights",
+      "vfx_water_boardwalk_spray",
+      "vfx_drift_sparks",
+      "vfx_projectile_cannon",
+      "vfx_boost_pad_ring",
+      "vfx_item_burst",
+      "vfx_shield_bubble"
+    ]
+  },
+  "audio_signature": {
+    "genre": "清越江南琵琶古筝与轻快水韵节拍国风电子",
+    "menu_bpm": 100,
+    "race_bpm": 132,
+    "engine_timbre": "清雅轻快风驰画舫动力声"
+  },
+  "ui_lock": {
+    "paradigm_id": "oriental_scroll_lacquer",
+    "layout_id": "right_roster_stage",
+    "hud_archetype": "hud_arcade_top_telemetry",
+    "pause_archetype": "pause_oriental_scroll_tablet"
+  },
+  "staging_lock": {
+    "corridor_archetype": "S_waterfront_boardwalk",
+    "use_water_surface": true,
+    "skyline_mode": "ancient_ruin_valley",
+    "mountain_ring_mode": "layered_ink",
+    "tunnel_style": "朱漆雕花凌波画廊与悬灯连拱曲桥",
+    "water_profile": {
+      "surface_kind": "lake",
+      "water_level_y": -1.4,
+      "shallow_color": "#4db6ac",
+      "deep_color": "#1a535c",
+      "foam_color": "#eef9f5",
+      "wave_amp": 0.12,
+      "flow_speed": 0.65,
+      "caustics_strength": 0.3,
+      "piling_spacing_m": 12.0,
+      "piling_style": "carved_stone_pier_with_moss_waterline",
+      "boardwalk_deck_style": "bluestone_and_cedar_causeway",
+      "horizon_islands_min": 7,
+      "floating_buoys_and_boats": true
+    }
+  },
+  "track_profile_version": 1,
+  "track_detail": {
+    "route": "青石湖堤起跑长桥→荷塘九曲红栏木桥→湖心亭阁拱桥立交",
+    "animated_assets": "慢摇画舫游船、随风垂柳与湖面灯影锦鲤",
+    "lighting": "江南晨岚染青远山，镜面翡翠碧湖倒映亭桥与柔和波光",
+    "choice": "九曲亲水弯贴内线连漂叠x5踏浪倍率，宽拱桥外线借弧线稳保连击",
+    "hud": "青瓷玉环漂移倍率印章与湖堤小图",
+    "effects": "青绿水墨浪花尾迹、车尾破开水雾与鎏金荷瓣侧旋",
+    "sound": "青石板轮声、琵琶古筝水韵与木桥低鸣"
+  },
+  "debug_contract": {
+    "api": "window.__RACE_DEBUG__.stats()",
+    "required_fields": {
+      "gameMode": "M2_drift_combo",
+      "driftScore": "当前累计漂移总分",
+      "comboMult": "当前连击倍率，范围1~5",
+      "maxComboScore": "本场单次未落袋连击的最高得分"
+    }
+  }
+}

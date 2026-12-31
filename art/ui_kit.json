@@ -1,0 +1,350 @@
+{
+  "_meta": {
+    "mode": "seedream_all_buttons_atlas",
+    "atlas_grid": "3x3",
+    "cutout_engine_version": 3,
+    "thumbs_slicer_version": 3,
+    "thumbs_pair_count": 3,
+    "preset_pack": null,
+    "paradigm_id": "oriental_scroll_lacquer",
+    "paradigm_name": "东方国风 · 漆器云纹与宣纸印章风（Oriental Lacquer & Ink）",
+    "use_portrait_cards": false,
+    "layout_id": "right_roster_stage",
+    "hud_archetype": "hud_arcade_top_telemetry",
+    "craft_2d_style": "全界面采用严格二维正交、扁平浮雕式东方工艺语言：以暖宣纸、青绿矿石色与墨玉作为底面，朱砂红漆构成主边和印章色块，鎏金仅用于细线、如意云头、回纹包角与高光切边。层级明暗依靠漆层套色、细金线描边、内嵌色阶和极浅的同色浮雕表达，不使用黑灰桌面投影、弥散阴影、玻璃模糊或西式高光。主按钮为朱砂漆牌匾，横向牌匾主体两端收成对称云肩轮廓，四角嵌鎏金回纹，中央保留平整宣纸或深色漆面文字区；次按钮切换为墨玉或石青底配暖宣纸内芯；胶囊键采用修长玉佩式八角收腰轮廓；图标键统一为方印式玉佩底板。所有按钮共享朱砂外沿、鎏金细线、暖宣纸内边和云纹角饰，仅通过朱砂、石青、墨玉三套底色区分优先级。卡片、弹窗、槽位与徽章沿用同一套牌匾边框比例和回纹角花；速度表使用纤薄玉环，氮气图标使用金焰祥云，名次徽章使用朱砂方印与盾形玉托。纹饰保持稀疏、规整、对称，避免满铺复杂图案，确保竞速信息在高动态场景中仍清晰可读。",
+    "surface_tone": "themed_rich",
+    "thumbs_3d_wheeled": true,
+    "display_font_file": "zcool_xiaowei.ttf",
+    "display_font_label": "站酷小薇LOGO体（ZCOOL XiaoWei · SIL OFL 免费商用）"
+  },
+  "ui_logo": {
+    "width": 637,
+    "height": 260,
+    "aspect": 2.45,
+    "css_aspect_ratio": "637 / 260",
+    "render_mode": "fixed_aspect_contain",
+    "forbid_border_image": true,
+    "slice": [
+      57,
+      57,
+      57,
+      57
+    ],
+    "bar_endcap_slice": 124,
+    "file": "ui_logo.png",
+    "cutout_method": "native_rgba",
+    "alpha_source": "seedream_native_rgba",
+    "text_verified": true,
+    "usage": "游戏主标题艺术字 LOGO（透明 PNG，直接 <img> 展示，取代系统默认文字标题）",
+    "web_path": "./art/ui_logo.png"
+  },
+  "ui_btn_primary": {
+    "width": 567,
+    "height": 260,
+    "aspect": 2.181,
+    "css_aspect_ratio": "567 / 260",
+    "render_mode": "fixed_aspect_contain",
+    "forbid_border_image": true,
+    "slice": [
+      57,
+      57,
+      57,
+      57
+    ],
+    "bar_endcap_slice": 124,
+    "text_center_y_pct": 48.3,
+    "css_text_top": "48.3%",
+    "safe_inset_pct": [
+      14,
+      14,
+      18,
+      14
+    ],
+    "render_note": "直接引用 ui_tokens.css：aspect-ratio: var(--ui-btn-primary-ratio); background: url('./art/ui_btn_primary.png') center / contain no-repeat; 按钮文字使用 position: absolute; left: 50%; top: var(--ui-btn-primary-text-top); transform: translate(-50%, -50%); （实测视觉正中为 48.3%，严禁拉伸变形！）",
+    "file": "ui_btn_primary.png",
+    "cutout_method": "native_rgba",
+    "usage": "主发车/继续比赛大按钮底板（绝对无投影，文字用 --ui-btn-primary-text-top 居中）",
+    "web_path": "./art/ui_btn_primary.png",
+    "quality_ok": true,
+    "quality_note": "ok"
+  },
+  "ui_btn_secondary": {
+    "width": 463,
+    "height": 220,
+    "aspect": 2.105,
+    "css_aspect_ratio": "463 / 220",
+    "render_mode": "fixed_aspect_contain",
+    "forbid_border_image": true,
+    "slice": [
+      48,
+      48,
+      48,
+      48
+    ],
+    "bar_endcap_slice": 105,
+    "text_center_y_pct": 48.4,
+    "css_text_top": "48.4%",
+    "safe_inset_pct": [
+      14,
+      14,
+      18,
+      14
+    ],
+    "render_note": "直接引用 ui_tokens.css：aspect-ratio: var(--ui-btn-secondary-ratio); background: url('./art/ui_btn_secondary.png') center / contain no-repeat; 按钮文字使用 position: absolute; left: 50%; top: var(--ui-btn-secondary-text-top); transform: translate(-50%, -50%); （实测视觉正中为 48.4%，严禁拉伸变形！）",
+    "file": "ui_btn_secondary.png",
+    "cutout_method": "native_rgba",
+    "usage": "次级按钮底板（重新开始 / 返回车库 / 辅助操作按钮，与主按钮同源工艺！）",
+    "web_path": "./art/ui_btn_secondary.png",
+    "quality_ok": true,
+    "quality_note": "ok"
+  },
+  "ui_btn_pill": {
+    "width": 468,
+    "height": 190,
+    "aspect": 2.463,
+    "css_aspect_ratio": "468 / 190",
+    "render_mode": "fixed_aspect_contain",
+    "forbid_border_image": true,
+    "slice": [
+      41,
+      41,
+      41,
+      41
+    ],
+    "bar_endcap_slice": 91,
+    "text_center_y_pct": 47.6,
+    "css_text_top": "47.6%",
+    "safe_inset_pct": [
+      14,
+      14,
+      18,
+      14
+    ],
+    "render_note": "直接引用 ui_tokens.css：aspect-ratio: var(--ui-btn-pill-ratio); background: url('./art/ui_btn_pill.png') center / contain no-repeat; 按钮文字使用 position: absolute; left: 50%; top: var(--ui-btn-pill-text-top); transform: translate(-50%, -50%); （实测视觉正中为 47.6%，严禁拉伸变形！）",
+    "file": "ui_btn_pill.png",
+    "cutout_method": "native_rgba",
+    "usage": "胶囊切换键底板（标准/进阶难度、赛道标签、车手切换键全套统一使用！）",
+    "web_path": "./art/ui_btn_pill.png",
+    "quality_ok": true,
+    "quality_note": "ok"
+  },
+  "ui_btn_icon": {
+    "width": 220,
+    "height": 200,
+    "aspect": 1.1,
+    "css_aspect_ratio": "220 / 200",
+    "render_mode": "fixed_aspect_contain",
+    "forbid_border_image": true,
+    "slice": [
+      44,
+      44,
+      44,
+      44
+    ],
+    "bar_endcap_slice": 61,
+    "render_note": "等比图形切图（aspect-ratio: 220 / 200; background-size: contain / object-fit: contain; 严禁 border-image 拉伸）。",
+    "file": "ui_btn_icon.png",
+    "cutout_method": "native_rgba",
+    "usage": "工具图标按钮底托（右上角静音/天气/巡游/重置镜头 4 颗按钮统一底板！）",
+    "web_path": "./art/ui_btn_icon.png",
+    "quality_ok": true,
+    "quality_note": "ok"
+  },
+  "ui_slot_frame": {
+    "width": 260,
+    "height": 246,
+    "aspect": 1.057,
+    "css_aspect_ratio": "260 / 246",
+    "render_mode": "fixed_aspect_contain",
+    "forbid_border_image": true,
+    "slice": [
+      54,
+      54,
+      54,
+      54
+    ],
+    "bar_endcap_slice": 72,
+    "safe_inset_pct": [
+      12.6,
+      15.8,
+      12.2,
+      15.8
+    ],
+    "hollow_area_pct": 48.8,
+    "css_inner_inset": "12.6% 15.8% 12.2% 15.8%",
+    "file": "ui_slot_frame.png",
+    "cutout_method": "native_rgba",
+    "usage": "中间大面积镂空 1:1 战术槽框（复用于 E 道具 / Q 护盾 / X 技能图标框）",
+    "web_path": "./art/ui_slot_frame.png",
+    "quality_ok": true,
+    "quality_note": "ok"
+  },
+  "ui_gauge_frame": {
+    "width": 440,
+    "height": 432,
+    "aspect": 1.019,
+    "css_aspect_ratio": "440 / 432",
+    "render_mode": "fixed_aspect_contain",
+    "forbid_border_image": true,
+    "slice": [
+      95,
+      95,
+      95,
+      95
+    ],
+    "bar_endcap_slice": 123,
+    "safe_inset_pct": [
+      20.8,
+      21.4,
+      20.8,
+      21.4
+    ],
+    "hollow_area_pct": 26.1,
+    "css_inner_inset": "20.8% 21.4% 20.8% 21.4%",
+    "file": "ui_gauge_frame.png",
+    "cutout_method": "native_rgba",
+    "usage": "薄边大镂空速度表外框环（外框细薄不挡数字，套在动态 SVG 弧线与 km/h 外圈）",
+    "web_path": "./art/ui_gauge_frame.png",
+    "quality_ok": true,
+    "quality_note": "ok"
+  },
+  "ui_header_crest": {
+    "width": 600,
+    "height": 220,
+    "aspect": 2.727,
+    "css_aspect_ratio": "600 / 220",
+    "render_mode": "fixed_aspect_contain",
+    "forbid_border_image": true,
+    "slice": [
+      48,
+      48,
+      48,
+      48
+    ],
+    "bar_endcap_slice": 105,
+    "render_note": "等比图形切图（aspect-ratio: 600 / 220; background-size: contain / object-fit: contain; 严禁 border-image 拉伸）。",
+    "file": "ui_header_crest.png",
+    "cutout_method": "native_rgba",
+    "usage": "居中弹窗顶部/战况横幅主题装饰眉徽（严禁 border-image 拉伸）",
+    "web_path": "./art/ui_header_crest.png",
+    "quality_ok": true,
+    "quality_note": "ok"
+  },
+  "ui_rank_badge": {
+    "width": 197,
+    "height": 220,
+    "aspect": 0.895,
+    "css_aspect_ratio": "197 / 220",
+    "render_mode": "fixed_aspect_contain",
+    "forbid_border_image": true,
+    "slice": [
+      43,
+      43,
+      43,
+      43
+    ],
+    "bar_endcap_slice": 55,
+    "render_note": "等比图形切图（aspect-ratio: 197 / 220; background-size: contain / object-fit: contain; 严禁 border-image 拉伸）。",
+    "file": "ui_rank_badge.png",
+    "cutout_method": "native_rgba",
+    "usage": "实时排名榜与完赛名次主题徽章底托（无数字）",
+    "web_path": "./art/ui_rank_badge.png",
+    "quality_ok": true,
+    "quality_note": "ok"
+  },
+  "ui_nitro_icon": {
+    "width": 220,
+    "height": 190,
+    "aspect": 1.158,
+    "css_aspect_ratio": "220 / 190",
+    "render_mode": "fixed_aspect_contain",
+    "forbid_border_image": true,
+    "slice": [
+      41,
+      41,
+      41,
+      41
+    ],
+    "bar_endcap_slice": 61,
+    "render_note": "等比图形切图（aspect-ratio: 220 / 190; background-size: contain / object-fit: contain; 严禁 border-image 拉伸）。",
+    "file": "ui_nitro_icon.png",
+    "cutout_method": "native_rgba",
+    "usage": "氮气存气槽与加速提示主题徽标",
+    "web_path": "./art/ui_nitro_icon.png",
+    "quality_ok": true,
+    "quality_note": "ok"
+  },
+  "ui_thumb_pair_1": {
+    "file": "ui_thumb_pair_1.png",
+    "web_path": "./art/ui_thumb_pair_1.png",
+    "width": 400,
+    "height": 300,
+    "aspect": 1.333,
+    "css_aspect_ratio": "400 / 300",
+    "quality_ok": true,
+    "usage": "按钮大图预览（占按钮面积 75%~85%，文字尽量精简，严禁缩成邮票小方格！）",
+    "source": "3d_showcase_wheeled"
+  },
+  "ui_thumb_pair_2": {
+    "file": "ui_thumb_pair_2.png",
+    "web_path": "./art/ui_thumb_pair_2.png",
+    "width": 400,
+    "height": 300,
+    "aspect": 1.333,
+    "css_aspect_ratio": "400 / 300",
+    "quality_ok": true,
+    "usage": "按钮大图预览（占按钮面积 75%~85%，文字尽量精简，严禁缩成邮票小方格！）",
+    "source": "3d_showcase_wheeled"
+  },
+  "ui_thumb_pair_3": {
+    "file": "ui_thumb_pair_3.png",
+    "web_path": "./art/ui_thumb_pair_3.png",
+    "width": 400,
+    "height": 300,
+    "aspect": 1.333,
+    "css_aspect_ratio": "400 / 300",
+    "quality_ok": true,
+    "usage": "按钮大图预览（占按钮面积 75%~85%，文字尽量精简，严禁缩成邮票小方格！）",
+    "source": "3d_showcase_wheeled"
+  },
+  "ui_thumb_track_1": {
+    "file": "ui_thumb_track_1.png",
+    "web_path": "./art/ui_thumb_track_1.png",
+    "width": 400,
+    "height": 300,
+    "aspect": 1.333,
+    "css_aspect_ratio": "400 / 300",
+    "quality_ok": true,
+    "usage": "按钮大图预览（占按钮面积 75%~85%，文字尽量精简，严禁缩成邮票小方格！）"
+  },
+  "ui_thumb_track_2": {
+    "file": "ui_thumb_track_2.png",
+    "web_path": "./art/ui_thumb_track_2.png",
+    "width": 400,
+    "height": 300,
+    "aspect": 1.333,
+    "css_aspect_ratio": "400 / 300",
+    "quality_ok": true,
+    "usage": "按钮大图预览（占按钮面积 75%~85%，文字尽量精简，严禁缩成邮票小方格！）"
+  },
+  "ui_thumb_track_3": {
+    "file": "ui_thumb_track_3.png",
+    "web_path": "./art/ui_thumb_track_3.png",
+    "width": 400,
+    "height": 300,
+    "aspect": 1.333,
+    "css_aspect_ratio": "400 / 300",
+    "quality_ok": true,
+    "usage": "按钮大图预览（占按钮面积 75%~85%，文字尽量精简，严禁缩成邮票小方格！）"
+  },
+  "ui_thumb_track_4": {
+    "file": "ui_thumb_track_4.png",
+    "web_path": "./art/ui_thumb_track_4.png",
+    "width": 400,
+    "height": 300,
+    "aspect": 1.333,
+    "css_aspect_ratio": "400 / 300",
+    "quality_ok": true,
+    "usage": "按钮大图预览（占按钮面积 75%~85%，文字尽量精简，严禁缩成邮票小方格！）"
+  }
+}

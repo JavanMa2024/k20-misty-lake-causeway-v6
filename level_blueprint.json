@@ -1,0 +1,247 @@
+{
+  "track_id": "track_1",
+  "name": "烟雨画舫湖堤",
+  "archetype_id": "lakeside_causeway_serpentine",
+  "archetype_name": "V10 · 烟雨湖心长堤曲桥（亲水石堤+双亭曲桥+湖心岛立交）",
+  "modifiers": {
+    "mirror_x": false,
+    "reverse": false,
+    "rotate_deg": 12.0,
+    "elevation_scale": 0.96,
+    "aspect_x": 1.0,
+    "aspect_z": 1.02
+  },
+  "track_control_points": [
+    [
+      -55.1,
+      1.34,
+      105.1,
+      7.17,
+      "causeway_start"
+    ],
+    [
+      7.5,
+      1.34,
+      118.4,
+      7.17,
+      "causeway_start"
+    ],
+    [
+      69.2,
+      1.54,
+      116.9,
+      6.94,
+      "east_willow_bend"
+    ],
+    [
+      117.2,
+      2.69,
+      83.3,
+      6.12,
+      "pavilion_pier_e"
+    ],
+    [
+      112.2,
+      5.95,
+      30.1,
+      5.92,
+      "arch_bridge_climb"
+    ],
+    [
+      61.5,
+      10.18,
+      8.9,
+      5.92,
+      "lake_arch_overpass"
+    ],
+    [
+      110.8,
+      11.71,
+      -30.7,
+      5.92,
+      "island_terrace_e"
+    ],
+    [
+      93.2,
+      10.56,
+      -82.4,
+      5.64,
+      "north_lotus_crest"
+    ],
+    [
+      35.5,
+      7.87,
+      -109.2,
+      5.64,
+      "north_causeway_mid"
+    ],
+    [
+      -30.8,
+      6.14,
+      -115.0,
+      6.24,
+      "misty_pagoda_turn"
+    ],
+    [
+      -93.9,
+      4.03,
+      -97.1,
+      6.24,
+      "west_reed_bank"
+    ],
+    [
+      -126.8,
+      2.11,
+      -47.8,
+      6.24,
+      "west_zigzag_bridge_1"
+    ],
+    [
+      -84.7,
+      1.34,
+      -5.5,
+      6.48,
+      "west_zigzag_bridge_2"
+    ],
+    [
+      -135.1,
+      1.92,
+      29.7,
+      6.48,
+      "south_boathouse_bend"
+    ],
+    [
+      -122.1,
+      1.54,
+      74.2,
+      6.82,
+      "lantern_wharf_sw"
+    ],
+    [
+      -92.2,
+      1.34,
+      97.2,
+      7.04,
+      "final_causeway_join"
+    ]
+  ],
+  "shortcuts": [],
+  "split_forks": [
+    {
+      "id": "fork_1",
+      "name": "双线分叉外环道",
+      "from_cp": 7,
+      "to_cp": 10,
+      "side": "left",
+      "waypoints": [
+        [
+          39.7,
+          7.87,
+          -125.2
+        ],
+        [
+          -32.3,
+          6.14,
+          -131.4
+        ]
+      ],
+      "halfWidth": 4.6,
+      "style": "split_merge_fork"
+    }
+  ],
+  "start_and_garage": {
+    "start_arch_cp": 0,
+    "start_arch_desc": "双柱主题弧顶起跑拱门，位于开阔起跑直道中央",
+    "garage_spot": "紧邻起跑直道观景台，车头右前 35° 平视，背后清晰露出起跑拱门、高架山地与蓝天"
+  },
+  "landmarks": [
+    {
+      "id": "landmark_1",
+      "name": "烟雨湖心阁",
+      "x": 38.8,
+      "z": -144.0,
+      "height_m": 29.8,
+      "blockout_parts": "位于湖心岛礁上的双层重檐楼阁，朱漆柱、青绿瓦、鎏金宝顶和飞檐翘角，底层环水设回廊，阁身倒映在湖面并由九曲栈桥与主赛道相连。"
+    },
+    {
+      "id": "landmark_2",
+      "name": "长虹跨湖石拱桥",
+      "x": 156.6,
+      "z": 52.1,
+      "height_m": 23.9,
+      "blockout_parts": "横跨湖面的巨型青石拱桥，主拱高阔，桥下可通行画舫；桥身带朱砂栏杆、望柱和石雕吸水兽，桥顶中央立有鎏金云纹牌坊。"
+    },
+    {
+      "id": "landmark_3",
+      "name": "九曲红栏木栈桥",
+      "x": -140.9,
+      "z": -125.9,
+      "height_m": 23.9,
+      "blockout_parts": "由杉木桩基托起的九曲栈桥，桥面连续转折，朱漆栏杆配鎏金柱头，转角处设置荷叶灯和观景小平台，桥下可见锦鲤与水草。"
+    }
+  ],
+  "environment_zones": {
+    "water_areas": [
+      {
+        "x": -11.5,
+        "z": 35.1,
+        "radius_x": 165.0,
+        "radius_z": 137.7,
+        "y": -1.4
+      },
+      {
+        "x": 23.9,
+        "z": -45.0,
+        "radius_x": 64.0,
+        "radius_z": 42.8,
+        "y": -1.4
+      }
+    ],
+    "village_clusters": [
+      {
+        "x": 66.1,
+        "z": -31.8,
+        "count": 5
+      },
+      {
+        "x": -36.3,
+        "z": -59.9,
+        "count": 5
+      }
+    ]
+  },
+  "palette_from_master": {
+    "sky_top": "#85b8b8",
+    "sky_horizon": "#d6f2ff",
+    "road_main": "#9c9484",
+    "road_bridge": "#3c7a6c",
+    "road_stone": "#8b8d94",
+    "curb_a": "#c44536",
+    "curb_b": "#efe9d5",
+    "terrain_low": "#3c7a6c",
+    "terrain_high": "#5d9c87",
+    "water": "#2a8c82",
+    "accent": "#e2b04a"
+  },
+  "_geometry_audit": {
+    "passed": true,
+    "issues": [],
+    "metrics": {
+      "cp_count": 16,
+      "total_length_m": 926.6,
+      "elevation_span_m": 10.4,
+      "max_slope_deg": 6.1,
+      "min_cp_angle_deg": 61.5,
+      "overpass_crossings": 0,
+      "min_crossing_clearance_m": null,
+      "landmark_clearances_m": {
+        "landmark_1": 28.9,
+        "landmark_2": 29.9,
+        "landmark_3": 46.1
+      },
+      "shortcut_count": 0,
+      "shortcut_collisions": 0
+    }
+  },
+  "_cartridge_locked": true
+}

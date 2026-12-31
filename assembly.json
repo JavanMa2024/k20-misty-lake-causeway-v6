@@ -1,0 +1,1303 @@
+{
+  "kart_body_2": {
+    "id": "kart_body_2",
+    "kind": "kart_body",
+    "source": "hunyuan_3d",
+    "file": "models/kart_body_2.glb",
+    "showcase_file": "models/showcase/kart_body_2.glb",
+    "showcase_triangles": 179999,
+    "bytes": 2436076,
+    "triangles": 31987,
+    "anchors": {
+      "bbox_min": [
+        -0.6297,
+        0.0001,
+        -0.2213
+      ],
+      "bbox_max": [
+        0.5247,
+        0.3384,
+        0.2194
+      ],
+      "size": [
+        1.1544,
+        0.3384,
+        0.4408
+      ],
+      "center": [
+        -0.0525,
+        0.1692,
+        -0.0009
+      ],
+      "front_axle_z": 0.1136,
+      "rear_axle_z": -0.1244,
+      "track_half_width": 0.5541,
+      "wheel_radius": 0.0947,
+      "seat_z": -0.0186,
+      "seat_floor": 0.0745
+    },
+    "sha256": "e92f5da77ce43f4461ddd70ace9810678e5caa71254f2ed7b412351f7f21c62d"
+  },
+  "kart_body_3": {
+    "id": "kart_body_3",
+    "kind": "kart_body",
+    "source": "hunyuan_3d",
+    "file": "models/kart_body_3.glb",
+    "showcase_file": "models/showcase/kart_body_3.glb",
+    "showcase_triangles": 179999,
+    "bytes": 2573916,
+    "triangles": 31992,
+    "anchors": {
+      "bbox_min": [
+        -0.6125,
+        0,
+        -0.2673
+      ],
+      "bbox_max": [
+        0.5124,
+        0.3772,
+        0.28
+      ],
+      "size": [
+        1.1248,
+        0.3771,
+        0.5473
+      ],
+      "center": [
+        -0.0501,
+        0.1886,
+        0.0063
+      ],
+      "front_axle_z": 0.1487,
+      "rear_axle_z": -0.1469,
+      "track_half_width": 0.5399,
+      "wheel_radius": 0.1056,
+      "seat_z": -0.0155,
+      "seat_floor": 0.083
+    },
+    "sha256": "4316684b1410a5251c6244b3fffd6382a27e88c8f3aaf81fba0977273d8a6618"
+  },
+  "kart_body_1": {
+    "id": "kart_body_1",
+    "kind": "kart_body",
+    "source": "hunyuan_3d",
+    "file": "models/kart_body_1.glb",
+    "showcase_file": "models/showcase/kart_body_1.glb",
+    "showcase_triangles": 180000,
+    "bytes": 2512444,
+    "triangles": 31998,
+    "anchors": {
+      "bbox_min": [
+        -0.5987,
+        0,
+        -0.3044
+      ],
+      "bbox_max": [
+        0.4748,
+        0.3196,
+        0.2696
+      ],
+      "size": [
+        1.0735,
+        0.3196,
+        0.574
+      ],
+      "center": [
+        -0.062,
+        0.1598,
+        -0.0174
+      ],
+      "front_axle_z": 0.1318,
+      "rear_axle_z": -0.1781,
+      "track_half_width": 0.5153,
+      "wheel_radius": 0.0895,
+      "seat_z": -0.0404,
+      "seat_floor": 0.0703
+    },
+    "sha256": "c111e31b0fc50c086f48216330076680529f6ac44043ce7822bfff418809a38b"
+  },
+  "landmark_1": {
+    "id": "landmark_1",
+    "kind": "landmark",
+    "source": "hunyuan_3d",
+    "file": "models/landmark_1.glb",
+    "bytes": 13279888,
+    "triangles": 150000,
+    "anchors": {
+      "bbox_min": [
+        -0.4014,
+        0.0003,
+        -0.3879
+      ],
+      "bbox_max": [
+        0.3888,
+        0.5547,
+        0.4021
+      ],
+      "size": [
+        0.7902,
+        0.5545,
+        0.79
+      ],
+      "center": [
+        -0.0063,
+        0.2775,
+        0.0071
+      ]
+    },
+    "sha256": "036e63122a75ae65f8235c8e416a8e442688df3e9a5661733279e1d05c6898bd"
+  },
+  "wheel_1": {
+    "id": "wheel_1",
+    "kind": "wheel",
+    "source": "hunyuan_3d",
+    "file": "models/wheel_1.glb",
+    "showcase_file": "models/showcase/wheel_1.glb",
+    "showcase_triangles": 45000,
+    "bytes": 1333748,
+    "triangles": 7990,
+    "anchors": {
+      "bbox_min": [
+        -0.5898,
+        0.0005,
+        -0.2216
+      ],
+      "bbox_max": [
+        0.5912,
+        1.1814,
+        0.1632
+      ],
+      "size": [
+        1.1811,
+        1.1808,
+        0.3848
+      ],
+      "center": [
+        0.0007,
+        0.5909,
+        -0.0292
+      ],
+      "radius": 0.5905,
+      "thickness": 0.3848
+    },
+    "sha256": "c12f571c805c759c086467fed2a48919ff04a05d636d87773dc6e6643ffcf689"
+  },
+  "landmark_2": {
+    "id": "landmark_2",
+    "kind": "landmark",
+    "source": "hunyuan_3d",
+    "file": "models/landmark_2.glb",
+    "bytes": 11328596,
+    "triangles": 149999,
+    "anchors": {
+      "bbox_min": [
+        -0.569,
+        0,
+        -0.1355
+      ],
+      "bbox_max": [
+        0.555,
+        0.353,
+        0.136
+      ],
+      "size": [
+        1.124,
+        0.353,
+        0.2715
+      ],
+      "center": [
+        -0.007,
+        0.1765,
+        0.0002
+      ]
+    },
+    "sha256": "3e7f8593dcfe46e28ca93dbc9e4c742e65a2975ef44039c83a9a746f9c24512e"
+  },
+  "landmark_3": {
+    "id": "landmark_3",
+    "kind": "landmark",
+    "source": "hunyuan_3d",
+    "file": "models/landmark_3.glb",
+    "bytes": 12769556,
+    "triangles": 150000,
+    "anchors": {
+      "bbox_min": [
+        -0.4777,
+        -0.0004,
+        -0.4148
+      ],
+      "bbox_max": [
+        0.4995,
+        0.1765,
+        0.3821
+      ],
+      "size": [
+        0.9772,
+        0.1769,
+        0.7968
+      ],
+      "center": [
+        0.0109,
+        0.0881,
+        -0.0163
+      ]
+    },
+    "sha256": "4cfbf2f9aaffe1e5c4cd8117a9e60783275ea6885872ac15b0fc0d7b5a92f1ae"
+  },
+  "prop_building_1": {
+    "id": "prop_building_1",
+    "kind": "prop",
+    "name": "临水茶寮式水榭：青瓦歇山顶、朱漆柱、",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_building_1.glb",
+    "bytes": 3644048,
+    "triangles": 14187,
+    "anchors": {
+      "bbox_min": [
+        -8.25,
+        0.0044,
+        -5.8868
+      ],
+      "bbox_max": [
+        8.2372,
+        8.3619,
+        5.8934
+      ],
+      "size": [
+        16.4872,
+        8.3575,
+        11.7802
+      ],
+      "center": [
+        -0.0064,
+        4.1832,
+        0.0033
+      ]
+    },
+    "sha256": "a41cfa3589f68f0c4ca9421c3f0534aa18d9b12e67fed3ba904d1bb238a4ca92"
+  },
+  "prop_building_2": {
+    "id": "prop_building_2",
+    "kind": "prop",
+    "name": "双层望湖阁：重檐飞角、石青瓦、鎏金宝",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_building_2.glb",
+    "bytes": 3219944,
+    "triangles": 14000,
+    "anchors": {
+      "bbox_min": [
+        -5.8395,
+        0,
+        -6.0803
+      ],
+      "bbox_max": [
+        5.8394,
+        11.498,
+        6.0737
+      ],
+      "size": [
+        11.6789,
+        11.498,
+        12.1539
+      ],
+      "center": [
+        0,
+        5.749,
+        -0.0033
+      ]
+    },
+    "sha256": "9fae623f49c19ec183c3929131a808bd0bbc8497a101fe4b3dd16749054932f1"
+  },
+  "prop_start_arch": {
+    "id": "prop_start_arch",
+    "kind": "prop",
+    "name": "跨赛道起跑门楼：双根朱漆立柱、弧形飞",
+    "category": "track_hero",
+    "source": "blender_visual_minimax:script:start_arch",
+    "file": "models/prop_start_arch.glb",
+    "bytes": 3090388,
+    "triangles": 14280,
+    "anchors": {
+      "bbox_min": [
+        -9.02,
+        0,
+        -1.675
+      ],
+      "bbox_max": [
+        9.02,
+        8.99,
+        1.675
+      ],
+      "size": [
+        18.04,
+        8.99,
+        3.35
+      ],
+      "center": [
+        0,
+        4.495,
+        0
+      ]
+    },
+    "sha256": "46c0a6ce4c294d1cbd8fc222950aea6e05da111d1f95cdf97de7d0913fd65b2e"
+  },
+  "prop_grandstand_1": {
+    "id": "prop_grandstand_1",
+    "kind": "prop",
+    "name": "临湖观礼棚：木构阶梯看台覆青绿布幔，",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_grandstand_1.glb",
+    "bytes": 3090384,
+    "triangles": 14000,
+    "anchors": {
+      "bbox_min": [
+        -7.8,
+        0,
+        -3.435
+      ],
+      "bbox_max": [
+        7.8,
+        5.05,
+        3.4338
+      ],
+      "size": [
+        15.6,
+        5.05,
+        6.8688
+      ],
+      "center": [
+        0,
+        2.525,
+        -0.0006
+      ]
+    },
+    "sha256": "5686d36c7d353e3fc0a2d9aae3cfdf89ebe66c129fd6f9cd4b434f4cd66ff172"
+  },
+  "prop_cottage_a": {
+    "id": "prop_cottage_a",
+    "kind": "prop",
+    "name": "白墙青瓦的江南临水茶寮，带木格窗、小",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_cottage_a.glb",
+    "bytes": 3101344,
+    "triangles": 14140,
+    "anchors": {
+      "bbox_min": [
+        -4.1753,
+        0,
+        -3.6675
+      ],
+      "bbox_max": [
+        4.1753,
+        6.5484,
+        3.6675
+      ],
+      "size": [
+        8.3505,
+        6.5484,
+        7.335
+      ],
+      "center": [
+        0,
+        3.2742,
+        0
+      ]
+    },
+    "sha256": "7899a7486656ed927d22d361e65de12a74fcdbcfa93018cfef72480b99218389"
+  },
+  "prop_cottage_tall": {
+    "id": "prop_cottage_tall",
+    "kind": "prop",
+    "name": "望湖更楼：三层木构高阁，层层收分并配",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_cottage_tall.glb",
+    "bytes": 3310540,
+    "triangles": 14320,
+    "anchors": {
+      "bbox_min": [
+        -4.7,
+        0.0064,
+        -5.425
+      ],
+      "bbox_max": [
+        4.7,
+        12.63,
+        5.4211
+      ],
+      "size": [
+        9.4,
+        12.6236,
+        10.8461
+      ],
+      "center": [
+        0,
+        6.3182,
+        -0.0019
+      ]
+    },
+    "sha256": "c5d2804939e7c890416d106cfe7323edd05ef1496fc21d966551528afef3acac"
+  },
+  "prop_tunnel_portal": {
+    "id": "prop_tunnel_portal",
+    "kind": "prop",
+    "name": "朱漆雕花画廊门洞：双柱、斗拱、弧形飞",
+    "category": "track_hero",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_tunnel_portal.glb",
+    "bytes": 2931424,
+    "triangles": 14000,
+    "anchors": {
+      "bbox_min": [
+        -7.2,
+        0,
+        -2.18
+      ],
+      "bbox_max": [
+        7.2,
+        8.4632,
+        2.18
+      ],
+      "size": [
+        14.4,
+        8.4632,
+        4.36
+      ],
+      "center": [
+        0,
+        4.2316,
+        0
+      ]
+    },
+    "sha256": "6b11113762e47f3393148d2b7df50d718ff905e37f5757969c7d9ecf3d1fe4b1"
+  },
+  "prop_bridge_arch": {
+    "id": "prop_bridge_arch",
+    "kind": "prop",
+    "name": "青石拱桥结构段：弧形桥拱、石砌桥墩、",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_bridge_arch.glb",
+    "bytes": 2611052,
+    "triangles": 12944,
+    "anchors": {
+      "bbox_min": [
+        -7.754,
+        0,
+        -2.56
+      ],
+      "bbox_max": [
+        7.754,
+        7.858,
+        2.56
+      ],
+      "size": [
+        15.508,
+        7.858,
+        5.12
+      ],
+      "center": [
+        0,
+        3.929,
+        0
+      ]
+    },
+    "sha256": "2d7b7a2e42663b1b4c26d8a656aeb8c0dcea53a5616271a9183f37f0a883fa85"
+  },
+  "prop_dock_1": {
+    "id": "prop_dock_1",
+    "kind": "prop",
+    "name": "画舫码头栈道：杉木平台、青石踏步、系",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_dock_1.glb",
+    "bytes": 2836904,
+    "triangles": 13586,
+    "anchors": {
+      "bbox_min": [
+        -2.7967,
+        0,
+        -2.9573
+      ],
+      "bbox_max": [
+        2.7967,
+        2.4,
+        2.9573
+      ],
+      "size": [
+        5.5934,
+        2.4,
+        5.9146
+      ],
+      "center": [
+        0,
+        1.2,
+        0
+      ]
+    },
+    "sha256": "4ae72834b9a21731057e72efbbd0635be35a9f80b199ee6d50a525d335223b86"
+  },
+  "prop_gazebo_1": {
+    "id": "prop_gazebo_1",
+    "kind": "prop",
+    "name": "荷风亭：六角攒尖顶小亭，朱漆柱、石绿",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_gazebo_1.glb",
+    "bytes": 3188812,
+    "triangles": 14216,
+    "anchors": {
+      "bbox_min": [
+        -3.0996,
+        0,
+        -2.957
+      ],
+      "bbox_max": [
+        3.0996,
+        5.5884,
+        2.959
+      ],
+      "size": [
+        6.1993,
+        5.5884,
+        5.9161
+      ],
+      "center": [
+        0,
+        2.7942,
+        0.001
+      ]
+    },
+    "sha256": "377f37e8b54b164b5e61c6f367276511edebac71cb5dd7ba801b684fb3a5cd6b"
+  },
+  "prop_ramp_1": {
+    "id": "prop_ramp_1",
+    "kind": "prop",
+    "name": "鲤鱼跃浪弧形起跳坡台：青石弧面、鎏金",
+    "category": "track_func",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_ramp_1.glb",
+    "bytes": 2883052,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -4.01,
+        0,
+        -3.31
+      ],
+      "bbox_max": [
+        4.01,
+        2.2226,
+        3.31
+      ],
+      "size": [
+        8.02,
+        2.2226,
+        6.62
+      ],
+      "center": [
+        0,
+        1.1113,
+        0
+      ]
+    },
+    "sha256": "97f631bda396f6dbbeac10bf0d530ac97bf09f44dfab066e765ef3d6190b07d3"
+  },
+  "prop_itembox_1": {
+    "id": "prop_itembox_1",
+    "kind": "prop",
+    "name": "青瓷鎏金莲瓣匣：缓慢旋转的莲瓣形能量",
+    "category": "track_func",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_itembox_1.glb",
+    "bytes": 3380532,
+    "triangles": 10708,
+    "anchors": {
+      "bbox_min": [
+        -0.9278,
+        0,
+        -0.9278
+      ],
+      "bbox_max": [
+        0.9278,
+        1.2913,
+        0.9278
+      ],
+      "size": [
+        1.8557,
+        1.2913,
+        1.8557
+      ],
+      "center": [
+        0,
+        0.6457,
+        0
+      ]
+    },
+    "sha256": "f4111c2463c3f0a3b76e8fc6dc9f2f23275f1b66004da3ec6899e6ec5761522b"
+  },
+  "prop_lamp_1": {
+    "id": "prop_lamp_1",
+    "kind": "prop",
+    "name": "单臂宫灯路灯：墨色木质灯杆不发光，仅",
+    "category": "roadside",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_lamp_1.glb",
+    "bytes": 2540896,
+    "triangles": 3556,
+    "anchors": {
+      "bbox_min": [
+        -1.3307,
+        0,
+        -0.6809
+      ],
+      "bbox_max": [
+        1.3307,
+        4.81,
+        0.6809
+      ],
+      "size": [
+        2.6614,
+        4.81,
+        1.3617
+      ],
+      "center": [
+        0,
+        2.405,
+        0
+      ]
+    },
+    "sha256": "fe41a5d6fadec9d8516b18bedb14aa1c54638aadec9f556c372f64c6c1502ec1"
+  },
+  "prop_bunting_arch": {
+    "id": "prop_bunting_arch",
+    "kind": "prop",
+    "name": "跨路朱漆灯串门架：两根木柱、弧形横梁",
+    "category": "track_func",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_bunting_arch.glb",
+    "bytes": 3697028,
+    "triangles": 9420,
+    "anchors": {
+      "bbox_min": [
+        -5.3,
+        0,
+        -1.61
+      ],
+      "bbox_max": [
+        5.3,
+        6.422,
+        1.61
+      ],
+      "size": [
+        10.6,
+        6.422,
+        3.22
+      ],
+      "center": [
+        0,
+        3.211,
+        0
+      ]
+    },
+    "sha256": "a114d3ad4306652dcd1b2fd48b708b80f5e37ca251143ec57f258189705dc868"
+  },
+  "prop_chevron_sign": {
+    "id": "prop_chevron_sign",
+    "kind": "prop",
+    "name": "弯道立体双箭头导视牌：朱漆底板、宣纸",
+    "category": "roadside",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_chevron_sign.glb",
+    "bytes": 3295928,
+    "triangles": 8500,
+    "anchors": {
+      "bbox_min": [
+        -1.6449,
+        0,
+        -0.5953
+      ],
+      "bbox_max": [
+        1.6449,
+        2.7812,
+        0.5953
+      ],
+      "size": [
+        3.2898,
+        2.7812,
+        1.1905
+      ],
+      "center": [
+        0,
+        1.3906,
+        0
+      ]
+    },
+    "sha256": "e3a2d261263d60fa137a3b4771ac82e6014dcd6409c6c911a2c0984d92e3814d"
+  },
+  "prop_fence_1": {
+    "id": "prop_fence_1",
+    "kind": "prop",
+    "name": "低矮杉木护栏段：短木桩、单根朱漆横木",
+    "category": "roadside",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_fence_1.glb",
+    "bytes": 3257456,
+    "triangles": 6824,
+    "anchors": {
+      "bbox_min": [
+        -1.1116,
+        0,
+        -0.2439
+      ],
+      "bbox_max": [
+        1.1116,
+        1.2,
+        0.2439
+      ],
+      "size": [
+        2.2232,
+        1.2,
+        0.4878
+      ],
+      "center": [
+        0,
+        0.6,
+        0
+      ]
+    },
+    "sha256": "bfefe6789271d44f9e844a124a513b5e4bbadfe3f5adcf65fc7e7d3d20af8b9f"
+  },
+  "prop_tree_pine_1": {
+    "id": "prop_tree_pine_1",
+    "kind": "prop",
+    "name": "高挑垂柳：弯曲树干与分层下垂柳丝，随",
+    "category": "foliage",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_tree_pine_1.glb",
+    "bytes": 2929980,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -3.8597,
+        0.0715,
+        -1.1607
+      ],
+      "bbox_max": [
+        3.987,
+        8.3593,
+        1.1793
+      ],
+      "size": [
+        7.8467,
+        8.2878,
+        2.34
+      ],
+      "center": [
+        0.0636,
+        4.2154,
+        0.0093
+      ]
+    },
+    "sha256": "b688284c4c137b99b7ad9705ed9a370d7a3c95bea8207256937f68a243146962"
+  },
+  "prop_tree_broad_1": {
+    "id": "prop_tree_broad_1",
+    "kind": "prop",
+    "name": "宽冠古樟：粗壮树干、横向展开的多层树",
+    "category": "foliage",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_tree_broad_1.glb",
+    "bytes": 3084092,
+    "triangles": 6428,
+    "anchors": {
+      "bbox_min": [
+        -3.6376,
+        0,
+        -2.5657
+      ],
+      "bbox_max": [
+        3.6376,
+        7.5084,
+        2.5657
+      ],
+      "size": [
+        7.2752,
+        7.5084,
+        5.1314
+      ],
+      "center": [
+        0,
+        3.7542,
+        0
+      ]
+    },
+    "sha256": "45393d176508d420feaab357a226d3d3bcafe0302cfa84e4d7283cec44604517"
+  },
+  "prop_tree_blossom": {
+    "id": "prop_tree_blossom",
+    "kind": "prop",
+    "name": "垂丝海棠：粉色花簇与青绿枝叶构成彩色",
+    "category": "foliage",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_tree_blossom.glb",
+    "bytes": 2955048,
+    "triangles": 7524,
+    "anchors": {
+      "bbox_min": [
+        -3.3082,
+        0,
+        -2.2454
+      ],
+      "bbox_max": [
+        3.3082,
+        6.1201,
+        2.2454
+      ],
+      "size": [
+        6.6164,
+        6.1201,
+        4.4907
+      ],
+      "center": [
+        0,
+        3.06,
+        0
+      ]
+    },
+    "sha256": "72884ed1c96ee46c2e9d942ee42bfaa7920c6f6a3365b3d55d662ead0b33a66e"
+  },
+  "prop_bush_1": {
+    "id": "prop_bush_1",
+    "kind": "prop",
+    "name": "菖蒲与矮荷丛：剑形叶片、圆润荷叶和少",
+    "category": "foliage",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_bush_1.glb",
+    "bytes": 2411940,
+    "triangles": 5716,
+    "anchors": {
+      "bbox_min": [
+        -0.9674,
+        0,
+        -0.4643
+      ],
+      "bbox_max": [
+        0.9674,
+        1.6776,
+        0.4643
+      ],
+      "size": [
+        1.9348,
+        1.6776,
+        0.9286
+      ],
+      "center": [
+        0,
+        0.8388,
+        0
+      ]
+    },
+    "sha256": "a3d1019067321acf93db5ebbb3439efefa2a552b755c94a0311c1fc1cd84eee8"
+  },
+  "prop_rock_1": {
+    "id": "prop_rock_1",
+    "kind": "prop",
+    "name": "太湖石岩块：多孔、瘦皱、轮廓不规则，",
+    "category": "nature",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_rock_1.glb",
+    "bytes": 3091684,
+    "triangles": 8388,
+    "anchors": {
+      "bbox_min": [
+        -1.5847,
+        0,
+        -1.0475
+      ],
+      "bbox_max": [
+        1.5847,
+        4.0858,
+        1.0475
+      ],
+      "size": [
+        3.1694,
+        4.0858,
+        2.095
+      ],
+      "center": [
+        0,
+        2.0429,
+        0
+      ]
+    },
+    "sha256": "103e67ea90a99c35291dec14aca5eb3412c25022d4efbaa1bdf09634230200ac"
+  },
+  "prop_cliff_slab": {
+    "id": "prop_cliff_slab",
+    "kind": "prop",
+    "name": "青石叠岸模块：阶梯状石块、苔藓水线和",
+    "category": "nature",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_cliff_slab.glb",
+    "bytes": 2535668,
+    "triangles": 9500,
+    "anchors": {
+      "bbox_min": [
+        -5.5,
+        0,
+        -4.3
+      ],
+      "bbox_max": [
+        5.5,
+        5.3078,
+        4.3
+      ],
+      "size": [
+        11,
+        5.3078,
+        8.6
+      ],
+      "center": [
+        0,
+        2.6539,
+        0
+      ]
+    },
+    "sha256": "8a777c07393036dd08d7872e5f4fa184c8bc6f068ddd933df528c14e090a2bac"
+  },
+  "prop_balloon_1": {
+    "id": "prop_balloon_1",
+    "kind": "prop",
+    "name": "高空纸鸢与孔明灯组合：竹骨纸鸢缓慢起",
+    "category": "sky_accent",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_balloon_1.glb",
+    "bytes": 2367800,
+    "triangles": 8884,
+    "anchors": {
+      "bbox_min": [
+        -1.8773,
+        -8.6659,
+        -1.0708
+      ],
+      "bbox_max": [
+        4.89,
+        0.5283,
+        1.4953
+      ],
+      "size": [
+        6.7673,
+        9.1941,
+        2.5662
+      ],
+      "center": [
+        1.5063,
+        -4.0688,
+        0.2122
+      ]
+    },
+    "sha256": "5bdf3cba85ac107da477905707d143373ad6663151fb82019af98d9fe4b701d9"
+  },
+  "prop_billboard_1": {
+    "id": "prop_billboard_1",
+    "kind": "prop",
+    "name": "卷轴式彩绘广告牌：展开的宣纸画卷、青",
+    "category": "roadside",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_billboard_1.glb",
+    "bytes": 3085436,
+    "triangles": 7596,
+    "anchors": {
+      "bbox_min": [
+        -3.655,
+        0,
+        -0.36
+      ],
+      "bbox_max": [
+        3.655,
+        4.21,
+        0.36
+      ],
+      "size": [
+        7.31,
+        4.21,
+        0.72
+      ],
+      "center": [
+        0,
+        2.105,
+        0
+      ]
+    },
+    "sha256": "7ebbd4a004ee599870f6e441c3338e334908f24157f5ada9d715e9147bf93c76"
+  },
+  "prop_banner_post": {
+    "id": "prop_banner_post",
+    "kind": "prop",
+    "name": "朱漆导视旗杆：细长木杆、竖排布幡和鎏",
+    "category": "roadside",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_banner_post.glb",
+    "bytes": 2895348,
+    "triangles": 8500,
+    "anchors": {
+      "bbox_min": [
+        -1.1709,
+        0,
+        -0.475
+      ],
+      "bbox_max": [
+        1.1709,
+        5,
+        0.475
+      ],
+      "size": [
+        2.3417,
+        5,
+        0.95
+      ],
+      "center": [
+        0,
+        2.5,
+        0
+      ]
+    },
+    "sha256": "c20feb737428f3cf75b3da1ab140bae32b70314cbbc8d7ba7e1ad3c6600e41f1"
+  },
+  "prop_planter_1": {
+    "id": "prop_planter_1",
+    "kind": "prop",
+    "name": "青瓷荷花缸：釉面缸体、荷叶、荷花与水",
+    "category": "foliage",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_planter_1.glb",
+    "bytes": 2608232,
+    "triangles": 7496,
+    "anchors": {
+      "bbox_min": [
+        -0.77,
+        0,
+        -0.77
+      ],
+      "bbox_max": [
+        0.77,
+        1.305,
+        0.77
+      ],
+      "size": [
+        1.54,
+        1.305,
+        1.54
+      ],
+      "center": [
+        0,
+        0.6525,
+        0
+      ]
+    },
+    "sha256": "83bbbdad1be46fbbbe6433232da50266859769f0e334af7068abce9dbbcc75f0"
+  },
+  "prop_stall_1": {
+    "id": "prop_stall_1",
+    "kind": "prop",
+    "name": "湖畔茶点补给亭：木构小摊、青绿布棚、",
+    "category": "decor",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_stall_1.glb",
+    "bytes": 3190116,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -2.8494,
+        0,
+        -2.7693
+      ],
+      "bbox_max": [
+        2.8494,
+        3.6243,
+        2.7733
+      ],
+      "size": [
+        5.6989,
+        3.6243,
+        5.5427
+      ],
+      "center": [
+        0,
+        1.8121,
+        0.002
+      ]
+    },
+    "sha256": "0d1aee99002a8c037f0aac887d098d46ccf7a4b96a8090aa2657e95b198b00b6"
+  },
+  "prop_micro_scatter": {
+    "id": "prop_micro_scatter",
+    "kind": "prop",
+    "name": "朱漆路锥、小石狮、莲灯与竹篓组合，尺",
+    "category": "decor",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_micro_scatter.glb",
+    "bytes": 2575676,
+    "triangles": 8644,
+    "anchors": {
+      "bbox_min": [
+        -0.9701,
+        0,
+        -0.4294
+      ],
+      "bbox_max": [
+        0.9701,
+        1.0355,
+        0.4294
+      ],
+      "size": [
+        1.9402,
+        1.0355,
+        0.8588
+      ],
+      "center": [
+        0,
+        0.5177,
+        0
+      ]
+    },
+    "sha256": "ea278bc08631b50c60c9856227697318953dc58ea02207f7550f6b150c775094"
+  },
+  "prop_vista_peak_1": {
+    "id": "prop_vista_peak_1",
+    "kind": "prop",
+    "name": "青绿主峰：陡峭层叠山体、披麻皴式岩面",
+    "category": "vista_terrain",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_vista_peak_1.glb",
+    "bytes": 3083000,
+    "triangles": 14478,
+    "anchors": {
+      "bbox_min": [
+        -20.3088,
+        0,
+        -17.2285
+      ],
+      "bbox_max": [
+        20.3088,
+        47.92,
+        17.2285
+      ],
+      "size": [
+        40.6176,
+        47.92,
+        34.457
+      ],
+      "center": [
+        0,
+        23.96,
+        0
+      ]
+    },
+    "sha256": "02bb84408787c6a5ac254970dd1e651588ccb8060a2206b436302f918a70c057"
+  },
+  "prop_skyline_tower_a": {
+    "id": "prop_skyline_tower_a",
+    "kind": "prop",
+    "name": "曲面飞檐的望湖塔：多边形塔身、层层外",
+    "category": "vista_arch",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_skyline_tower_a.glb",
+    "bytes": 3397636,
+    "triangles": 16000,
+    "anchors": {
+      "bbox_min": [
+        -23.9,
+        0,
+        -20.1108
+      ],
+      "bbox_max": [
+        23.9,
+        68.0015,
+        20.1108
+      ],
+      "size": [
+        47.8,
+        68.0015,
+        40.2216
+      ],
+      "center": [
+        0,
+        34.0008,
+        0
+      ]
+    },
+    "sha256": "71c67c29e76d6e9c4b2a281b7f072ca07efe002b9fe50807056d33c55c8a80a1"
+  },
+  "prop_vista_arch_far": {
+    "id": "prop_vista_arch_far",
+    "kind": "prop",
+    "name": "层叠远山间的古寺山门、楼阁群与廊桥剪",
+    "category": "vista_arch",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_vista_arch_far.glb",
+    "bytes": 3025196,
+    "triangles": 16864,
+    "anchors": {
+      "bbox_min": [
+        -27.1003,
+        0,
+        -19.7968
+      ],
+      "bbox_max": [
+        27.1003,
+        38,
+        19.7968
+      ],
+      "size": [
+        54.2005,
+        38,
+        39.5936
+      ],
+      "center": [
+        0,
+        19,
+        0
+      ]
+    },
+    "sha256": "8a2d1282a98f50d9a0a3c0a0b610b3c916b4d06be22835c4c0a243a5f8219c58"
+  },
+  "prop_vista_spire_1": {
+    "id": "prop_vista_spire_1",
+    "kind": "prop",
+    "name": "文峰塔：高耸收分的七层砖塔、飞檐翘角",
+    "category": "vista_arch",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_vista_spire_1.glb",
+    "bytes": 2957224,
+    "triangles": 16000,
+    "anchors": {
+      "bbox_min": [
+        -16.6843,
+        0,
+        -15.6847
+      ],
+      "bbox_max": [
+        16.6843,
+        47.9329,
+        15.6847
+      ],
+      "size": [
+        33.3686,
+        47.9329,
+        31.3694
+      ],
+      "center": [
+        0,
+        23.9664,
+        0
+      ]
+    },
+    "sha256": "cb23d7babd4bea5b5a40da3b68c92d02116a4a703b32c76719605d3bb45e5f55"
+  }
+}

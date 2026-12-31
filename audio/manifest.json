@@ -1,0 +1,216 @@
+{
+  "license": "CC0-1.0",
+  "roles": {
+    "perfect_start": [
+      {
+        "file": "audio/perfect_start_1.ogg",
+        "license": "CC0-1.0",
+        "author": "StarNinjas, rubberduck",
+        "source_role": "headshot_crit",
+        "bytes": 14492
+      },
+      {
+        "file": "audio/perfect_start_2.ogg",
+        "license": "CC0-1.0",
+        "author": "StarNinjas, rubberduck",
+        "source_role": "headshot_crit",
+        "bytes": 14562
+      }
+    ],
+    "ui_click": [
+      {
+        "file": "audio/ui_click_1.ogg",
+        "license": "CC0-1.0",
+        "author": "BMacZero, Kenney (kenney.nl)",
+        "source_role": "ui_click",
+        "bytes": 6489
+      },
+      {
+        "file": "audio/ui_click_2.ogg",
+        "license": "CC0-1.0",
+        "author": "BMacZero, Kenney (kenney.nl)",
+        "source_role": "ui_click",
+        "bytes": 9753
+      }
+    ],
+    "item_hit": [
+      {
+        "file": "audio/item_hit_1.ogg",
+        "license": "CC0-1.0",
+        "author": "Kenney (kenney.nl), Spring Spring, rubberduck",
+        "source_role": "explosion",
+        "bytes": 66031
+      },
+      {
+        "file": "audio/item_hit_2.ogg",
+        "license": "CC0-1.0",
+        "author": "Kenney (kenney.nl), rubberduck, unfa",
+        "source_role": "explosion",
+        "bytes": 51408
+      }
+    ],
+    "warning_alert": [
+      {
+        "file": "audio/warning_alert_1.ogg",
+        "license": "CC0-1.0",
+        "author": "rubberduck",
+        "source_role": "ui_alert",
+        "bytes": 57821
+      },
+      {
+        "file": "audio/warning_alert_2.wav",
+        "license": "CC0-1.0",
+        "author": "Kenney",
+        "source_role": "ui_alert",
+        "bytes": 94124
+      }
+    ],
+    "bgm_victory": [
+      {
+        "file": "audio/bgm_victory.ogg",
+        "license": "CC0-1.0",
+        "author": "SRG774",
+        "source_role": "bgm_victory",
+        "bytes": 36946
+      }
+    ],
+    "bgm_defeat": [
+      {
+        "file": "audio/bgm_defeat.ogg",
+        "license": "CC0-1.0",
+        "author": "Brandon Morris, NenadSimic, bart",
+        "source_role": "bgm_defeat",
+        "bytes": 45558
+      }
+    ],
+    "wall_bump": [
+      {
+        "file": "audio/wall_bump_1.wav",
+        "license": "CC0-1.0",
+        "author": "Kenney",
+        "source_role": "impact_metal",
+        "bytes": 28844
+      },
+      {
+        "file": "audio/wall_bump_2.wav",
+        "license": "CC0-1.0",
+        "author": "Kenney",
+        "source_role": "impact_metal",
+        "bytes": 28844
+      }
+    ],
+    "item_pickup": [
+      {
+        "file": "audio/item_pickup_1.wav",
+        "license": "CC0-1.0",
+        "author": "Kenney",
+        "source_role": "impact_crystal",
+        "bytes": 44684
+      },
+      {
+        "file": "audio/item_pickup_2.wav",
+        "license": "CC0-1.0",
+        "author": "Kenney",
+        "source_role": "impact_crystal",
+        "bytes": 44684
+      }
+    ],
+    "shield_reflect": [
+      {
+        "file": "audio/shield_reflect.wav",
+        "license": "CC0-1.0",
+        "author": "Kenney",
+        "source_role": "parry",
+        "bytes": 124844
+      }
+    ],
+    "drift_slide": [
+      {
+        "file": "audio/drift_slide.wav",
+        "license": "CC0-1.0",
+        "author": "Kenney",
+        "source_role": "slide",
+        "bytes": 111404
+      }
+    ],
+    "nitro_burst": [
+      {
+        "file": "audio/nitro_burst.wav",
+        "license": "CC0-1.0",
+        "author": "Kenney",
+        "source_role": "dash",
+        "bytes": 67244
+      }
+    ],
+    "ramp_jump": [
+      {
+        "file": "audio/ramp_jump.wav",
+        "license": "CC0-1.0",
+        "author": "Kenney",
+        "source_role": "jump",
+        "bytes": 29804
+      }
+    ],
+    "ramp_land": [
+      {
+        "file": "audio/ramp_land.wav",
+        "license": "CC0-1.0",
+        "author": "Kenney",
+        "source_role": "land",
+        "bytes": 38444
+      }
+    ],
+    "ui_hover": [
+      {
+        "file": "audio/ui_hover.wav",
+        "license": "CC0-1.0",
+        "author": "Kenney",
+        "source_role": "ui_hover",
+        "bytes": 12716
+      }
+    ],
+    "ui_confirm": [
+      {
+        "file": "audio/ui_confirm.wav",
+        "license": "CC0-1.0",
+        "author": "Kenney",
+        "source_role": "ui_confirm",
+        "bytes": 73004
+      }
+    ],
+    "ui_back": [
+      {
+        "file": "audio/ui_back.wav",
+        "license": "CC0-1.0",
+        "author": "Kenney",
+        "source_role": "ui_back",
+        "bytes": 47468
+      }
+    ],
+    "checkpoint_lap": [
+      {
+        "file": "audio/checkpoint_lap.wav",
+        "license": "CC0-1.0",
+        "author": "Kenney",
+        "source_role": "objective",
+        "bytes": 230444
+      }
+    ],
+    "item_zap": [
+      {
+        "file": "audio/item_zap_1.ogg",
+        "license": "CC0-1.0",
+        "author": "Qvantor",
+        "source_role": "arc_zap",
+        "bytes": 113301
+      },
+      {
+        "file": "audio/item_zap_2.ogg",
+        "license": "CC0-1.0",
+        "author": "Qvantor",
+        "source_role": "arc_zap",
+        "bytes": 114425
+      }
+    ]
+  }
+}

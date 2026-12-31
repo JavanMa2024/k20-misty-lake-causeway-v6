@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>烟雨画舫湖堤 · 极限漂移连击积分赛</title>
+  <link rel="stylesheet" href="./art/ui_tokens.css">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }</script>
+</head>
+<body data-phase="loading">
+  <canvas id="game"></canvas>
+  <div id="loading">
+    <img class="loading-logo" src="./art/ui_logo.png" alt="烟雨画舫湖堤">
+    <div class="asset-preload" aria-hidden="true">
+      <img src="./art/ui_thumb_pair_1.png" alt=""><img src="./art/ui_thumb_pair_2.png" alt=""><img src="./art/ui_thumb_pair_3.png" alt="">
+      <img src="./art/ui_thumb_track_1.png" alt=""><img src="./art/ui_thumb_track_2.png" alt=""><img src="./art/ui_thumb_track_3.png" alt=""><img src="./art/ui_thumb_track_4.png" alt="">
+    </div>
+    <p>研墨铺卷 · 画舫启航</p>
+    <div class="loading-line"><span></span></div>
+  </div>
+
+  <section id="menu" class="layer hidden">
+    <img class="menu-logo" src="./art/ui_logo.png" alt="烟雨画舫湖堤">
+    <div class="menu-tools">
+      <button class="ui-icon" data-action="mute" title="静音" aria-label="静音"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4zm12 1c1.3 1 1.3 3 0 4m2-7c3 2.4 3 7.6 0 10"/></svg></button>
+      <button class="ui-icon" data-action="weather" title="切换天气" aria-label="切换天气"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="4"/><path d="M9 2v2m0 10v2M2 9h2m10 0h2M4 4l1.5 1.5M12.5 12.5 14 14M7 17h10a4 4 0 0 0 0-8 5 5 0 0 0-9.6 1.5A3.3 3.3 0 0 0 7 17z"/></svg></button>
+      <button class="ui-icon" data-action="cruise" title="巡游赏车" aria-label="巡游赏车"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15-6.7M21 12a9 9 0 0 1-15 6.7"/><path d="M18 2v4h-4M6 22v-4h4"/></svg></button>
+      <button class="ui-icon" data-action="camera-reset" title="重置镜头" aria-label="重置镜头"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></button>
+      <button class="ui-icon" data-action="ftue-open" title="剧情与新手引导" aria-label="剧情与新手引导"><svg viewBox="0 0 24 24"><path d="M4 5c3-1 5-.5 8 1v14c-3-1.5-5-2-8-1zm16 0c-3-1-5-.5-8 1v14c3-1.5 5-2 8-1z"/></svg></button>
+    </div>
+
+    <div class="map-island">
+      <div class="island-title"><b>湖堤长卷</b><span>择一赛道</span></div>
+      <div id="track-cards"></div>
+    </div>
+
+    <aside class="roster">
+      <div class="island-title"><b>游侠车队</b><span>人车一体</span></div>
+      <div id="roster-cards"></div>
+    </aside>
+
+    <div class="launch-dock">
+      <div id="difficulty" class="difficulty"></div>
+      <button class="ui-primary" data-action="start"><span>开始比赛</span></button>
+    </div>
+    <div class="route-brief">
+      <b>首局路线选择</b>
+      <div><i>内</i><span><strong>九曲亲水弯</strong><small>贴内线连漂，收益更高但更易擦栏</small></span></div>
+      <div><i class="outer">外</i><span><strong>宽拱桥外线</strong><small>路线更长，以宽弧稳保连击</small></span></div>
+    </div>
+    <div class="menu-hint">拖动环绕赏车 · 滚轮缩放</div>
+  </section>
+
+  <div id="overhead-ranks"></div>
+  <section id="hud" class="layer hidden">
+    <canvas id="minimap" width="230" height="180"></canvas>
+    <div class="telemetry">
+      <div class="score-box"><small>总积分</small><b id="hud-score">0</b></div>
+      <div class="rank-box"><small>名次</small><b id="hud-rank">1</b><span>/ 3</span></div>
+      <div class="lap-box"><small>圈数</small><b id="hud-lap">1 / 3</b></div>
+      <div class="time-box"><small>计时</small><b id="hud-time">0:00.0</b></div>
+    </div>
+    <div id="hud-rankings" class="rankings"></div>
+
+    <div class="tactical">
+      <div class="tactic"><div class="slot-icon"><img src="./art/ui_slot_frame.png" alt=""><b id="hud-item-icon">空</b></div><span id="hud-item-name">道具</span><kbd>E</kbd></div>
+      <div class="tactic"><div class="slot-icon"><img src="./art/ui_slot_frame.png" alt=""><b>荷</b></div><span id="hud-shield">护盾就绪</span><kbd>Q</kbd></div>
+      <div class="tactic"><div class="slot-icon"><img src="./art/ui_slot_frame.png" alt=""><b>技</b></div><span id="hud-skill-name">踏浪连击</span><div class="skill-bar"><i id="hud-skill-bar"></i></div><kbd>X</kbd></div>
+    </div>
+
+    <div class="speedo">
+      <div class="gauge">
+        <svg viewBox="0 0 220 220"><path class="arc-bg" d="M38 174A88 88 0 1 1 182 174"/><path id="speed-arc" class="arc-fill" d="M38 174A88 88 0 1 1 182 174"/></svg>
+        <img src="./art/ui_gauge_frame.png" alt="">
+        <div class="speed-num"><b id="hud-speed">0</b><span>km/h</span></div>
+      </div>
+      <div class="nitro"><img src="./art/ui_nitro_icon.png" alt=""><div class="nitro-cells"><i></i><i></i><i></i></div><span id="hud-nitro-tip">SPACE 氮气喷射</span></div>
+      <div class="drift-meter"><i id="hud-drift-bar"></i></div>
+    </div>
+
+    <div id="combo" class="combo"><div class="jade-ring"><img src="./art/ui_rank_badge.png" alt=""><b id="combo-mult">x1</b></div><div><small>DRIFT COMBO</small><b id="combo-score">0</b><div class="combo-timer"><i id="combo-timer"></i></div></div></div>
+    <div id="route-lab" class="route-lab"><b>路线实验</b><div data-route="inner"><i>内</i><span><strong>九曲亲水弯</strong><small id="route-inner">等待驶入</small></span></div><div data-route="outer"><i>外</i><span><strong>宽拱桥外线</strong><small id="route-outer">等待驶入</small></span></div></div>
+    <div id="route-prompt" class="route-prompt"><b>前方分岔</b><span>直行 · 九曲亲水弯<small>贴内线贪分</small></span><span class="out">左转 · 宽拱桥外线<small>走宽弧保连击</small></span></div>
+    <div id="banner" class="banner"></div>
+    <div id="wrong-way" class="wrong-way">逆行！请立即掉头</div>
+    <div id="countdown" class="countdown"></div>
+    <div id="air-prompt" class="air-prompt">按 <kbd>F</kbd> 空中特技</div>
+    <div id="coach" class="coach"></div>
+    <div class="keys">W/↑ 油门 · A/D 转向 · Shift 漂移 · Space 氮气 · E 道具 · Q 护盾 · X 技能 · F 特技 · Esc 暂停</div>
+  </section>
+
+  <section id="pause" class="layer modal hidden">
+    <div class="scroll-panel pause-scroll">
+      <i class="roller left"></i><i class="roller right"></i>
+      <img class="crest pause-crest" src="./art/ui_header_crest.png" alt="">
+      <div class="pause-seal"><span>暂</span><span>停</span></div>
+      <div class="pause-stats"><b>烟雨暂歇</b><div id="pause-stats"></div></div>
+      <div class="seal-actions">
+        <button class="ui-primary" data-action="resume"><span>继续比赛</span></button>
+        <button class="ui-secondary" data-action="restart"><span>重新开始</span></button>
+        <button class="ui-secondary" data-action="menu"><span>返回车库</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="result" class="layer modal hidden">
+    <div class="scroll-panel result-scroll">
+      <i class="roller left"></i><i class="roller right"></i>
+      <img class="crest" src="./art/ui_header_crest.png" alt="">
+      <h2 id="result-title">比赛结束</h2>
+      <div id="result-table"></div>
+      <div id="route-proof"></div>
+      <p id="result-note"></p>
+      <div class="seal-actions">
+        <button class="ui-primary" data-action="restart"><span>再来一局</span></button>
+        <button class="ui-secondary" data-action="next-diff" id="next-diff"><span>晋级难度</span></button>
+        <button class="ui-secondary" data-action="menu"><span>返回车库</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="ftue-modal" class="layer modal hidden">
+    <div class="scroll-panel ftue-scroll">
+      <i class="roller left"></i><i class="roller right"></i>
+      <img class="crest" src="./art/ui_header_crest.png" alt="">
+      <div id="ftue-step"></div>
+      <div class="ftue-dots"><i></i><i></i><i></i></div>
+      <div class="seal-actions">
+        <button class="ui-secondary" data-action="ftue-close"><span>跳过</span></button>
+        <button class="ui-primary" data-action="ftue-next"><span id="ftue-next-label">下一卷</span></button>
+      </div>
+    </div>
+  </section>
+  <div id="toast" class="toast"></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

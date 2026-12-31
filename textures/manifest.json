@@ -1,0 +1,28 @@
+{
+  "_pbr_profile": "stylized_cartoon_v4_seamless",
+  "tex_road": {
+    "file": "textures/tex_road.jpg",
+    "normal": "textures/tex_road_normal.jpg",
+    "roughness": "textures/tex_road_roughness.jpg",
+    "bump": "textures/tex_road_bump.jpg",
+    "type": "seamless_pbr"
+  },
+  "tex_wall": {
+    "file": "textures/tex_wall.jpg",
+    "normal": "textures/tex_wall_normal.jpg",
+    "roughness": "textures/tex_wall_roughness.jpg",
+    "bump": "textures/tex_wall_bump.jpg",
+    "type": "seamless_pbr"
+  },
+  "tex_ground": {
+    "file": "textures/tex_ground.jpg",
+    "normal": "textures/tex_ground_normal.jpg",
+    "roughness": "textures/tex_ground_roughness.jpg",
+    "bump": "textures/tex_ground_bump.jpg",
+    "type": "seamless_pbr"
+  },
+  "sky_dome": {
+    "file": "textures/sky_dome.jpg",
+    "type": "equirectangular_sky"
+  }
+}

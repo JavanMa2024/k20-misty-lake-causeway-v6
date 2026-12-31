@@ -1,0 +1,40 @@
+/* 自动由 tools/ui_cutout.py 像素标定与离线商业字体配置生成（请勿手改） */
+/* 本局免费可商用(SIL OFL)离线展示字体：站酷小薇LOGO体（ZCOOL XiaoWei · SIL OFL 免费商用） */
+@font-face {
+  font-family: "GameDisplayFont";
+  src: url("../fonts/zcool_xiaowei.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --ui-display-font: "GameDisplayFont", "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", sans-serif;
+  --ui-body-font: "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
+  --ui-stroke-color: #17342F;
+  --ui-logo-ratio: 637 / 260;
+  --ui-btn-start-ratio: 567 / 260;
+  --ui-btn-start-text-top: 48.3%;
+  --ui-btn-primary-ratio: 567 / 260;
+  --ui-btn-primary-text-top: 48.3%;
+  --ui-btn-secondary-ratio: 463 / 220;
+  --ui-btn-secondary-text-top: 48.4%;
+  --ui-btn-pill-ratio: 468 / 190;
+  --ui-btn-pill-text-top: 47.6%;
+  --ui-btn-icon-ratio: 220 / 200;
+  --ui-bar-frame-ratio: 2.28 / 1;
+  --ui-bar-inner-inset: 28% 22% 28% 22%;
+  --ui-gauge-bezel-ratio: 440 / 432;
+  --ui-gauge-inner-inset: 20.8% 21.4% 20.8% 21.4%;
+  --ui-gauge-ring-ratio: 440 / 432;
+  --ui-gauge-ring-inset: 20.8% 21.4% 20.8% 21.4%;
+  --ui-gauge-frame-ratio: 440 / 432;
+  --ui-gauge-frame-inset: 20.8% 21.4% 20.8% 21.4%;
+  --ui-panel-frame-ratio: 1.28 / 1;
+  --ui-panel-safe-padding: 15.5% 15.0%;
+  --ui-slot-frame-ratio: 260 / 246;
+  --ui-slot-inner-inset: 12.6% 15.8% 12.2% 15.8%;
+  --ui-header-crest-ratio: 600 / 220;
+  --ui-rank-badge-ratio: 197 / 220;
+  --ui-nitro-icon-ratio: 220 / 190;
+}
